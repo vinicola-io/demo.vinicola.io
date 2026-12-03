@@ -113,7 +113,42 @@
           "url": "https://v1.vinous.com/producers/domaine-armand-rousseau-10bd587d-89c1-4acc-8d67-ffc821215cfc?article_id=4342"
         }
       ],
-      "tanninTexture": "FINE_GRAINED"
+      "tanninTexture": "FINE_GRAINED",
+      "guide": {
+        "sources": [
+          {
+            "label": "Neal Martin / Vinous",
+            "url": "https://v1.vinous.com/producers/domaine-armand-rousseau-10bd587d-89c1-4acc-8d67-ffc821215cfc?article_id=4342"
+          },
+          {
+            "label": "Bourgogne Wine Board",
+            "url": "https://www.bourgogne-wines.com/our-wines-our-terroir/bourgogne-and-its-appellations/gallery_files/site/321/402/57644/57693.pdf#page=1"
+          },
+          {
+            "label": "iDealwine",
+            "url": "https://www.idealwine.com/fr/acheter-vin/2529875-1-bouteille-Chambertin-Grand-Cru-Armand-Rousseau-Domaine-2016-Rouge"
+          }
+        ],
+        "temperature": {
+          "minC": 14,
+          "maxC": 16,
+          "matureBottle": true
+        },
+        "pairings": {
+          "ko": "소갈비 스테이크, 로스트 양고기, 레드와인 소스의 닭고기",
+          "en": "Rib steak, roast lamb and chicken in red wine sauce",
+          "ja": "リブステーキ、ローストラム、鶏の赤ワインソース",
+          "zh-Hans": "肋眼牛排、烤羊肉、红酒汁鸡肉",
+          "zh-Hant-TW": "肋眼牛排、烤羊肉、紅酒醬雞肉"
+        },
+        "drinkingWindow": {
+          "fromYear": 2023,
+          "throughYear": 2055,
+          "attribution": "Neal Martin / Vinous"
+        },
+        "alcoholTenths": 135,
+        "appellationBased": true
+      }
     }
   },
   {
@@ -164,7 +199,27 @@
           "url": "https://www.bbr.com/products-20161057092-2016-gevrey-chambertin-clos-st-jacques-1er-cru-domaine-armand-rousseau-burgundy"
         }
       ],
-      "tanninTexture": "FINE_GRAINED"
+      "tanninTexture": "FINE_GRAINED",
+      "guide": {
+        "sources": [
+          {
+            "label": "Bourgogne Wine Board",
+            "url": "https://www.bourgogne-wines.com/our-wines-our-terroir/bourgogne-and-its-appellations/gallery_files/site/321/402/57644/57684.pdf#page=1"
+          }
+        ],
+        "temperature": {
+          "minC": 15,
+          "maxC": 16
+        },
+        "pairings": {
+          "ko": "소갈비 스테이크, 푹 익힌 양고기, 에푸아스 치즈",
+          "en": "Rib steak, braised lamb and Époisses",
+          "ja": "リブステーキ、子羊の煮込み、エポワス",
+          "zh-Hans": "肋眼牛排、炖羊肉、埃普瓦斯奶酪",
+          "zh-Hant-TW": "肋眼牛排、燉羊肉、伊波瓦斯起司"
+        },
+        "appellationBased": true
+      }
     }
   },
   {
@@ -215,7 +270,27 @@
           "url": "https://www.burgundy-report.com/burgundy-report-extra/11-2017/de-vogue-2016/"
         }
       ],
-      "tannin": "HIGH"
+      "tannin": "HIGH",
+      "guide": {
+        "sources": [
+          {
+            "label": "Bourgogne Wine Board",
+            "url": "https://www.bourgogne-wines.com/wine-and-terroir/bourgogne-and-its-appellations/musigny%2C2458%2C9253.html?args=Y29tcF9pZD0yMjc4JmFjdGlvbj12aWV3RmljaGUmaWQ9MzYwJnw%3D"
+          }
+        ],
+        "temperature": {
+          "minC": 14,
+          "maxC": 16
+        },
+        "pairings": {
+          "ko": "윤기 나게 구운 오리, 로스트 양고기, 브리 드 모",
+          "en": "Glazed roast duck, roast lamb and Brie de Meaux",
+          "ja": "照り焼き風の鴨、ローストラム、ブリー・ド・モー",
+          "zh-Hans": "烤鸭、烤羊肉、莫城布里奶酪",
+          "zh-Hant-TW": "烤鴨、烤羊肉、莫城布里起司"
+        },
+        "appellationBased": true
+      }
     }
   },
   {
@@ -266,7 +341,28 @@
           "url": "https://vinous.com/wines/domaine-georges-roumier-chambolle-musigny-les-amoureuses-1er-cru/2016"
         }
       ],
-      "tanninTexture": "FINE_GRAINED"
+      "tanninTexture": "FINE_GRAINED",
+      "guide": {
+        "sources": [
+          {
+            "label": "Bourgogne Wine Board",
+            "url": "https://www.bourgogne-wines.com/nos-vins-nos-terroirs/tous-les-bourgognes/gallery_files/site/321/402/29684/29697.pdf#page=1"
+          }
+        ],
+        "temperature": {
+          "minC": 14,
+          "maxC": 16,
+          "matureBottle": true
+        },
+        "pairings": {
+          "ko": "송아지 로스트, 향을 살려 구운 가금류, 브리",
+          "en": "Roast veal, aromatic roast poultry and Brie",
+          "ja": "仔牛のロースト、香ばしく焼いた鳥料理、ブリー",
+          "zh-Hans": "烤小牛肉、烤禽肉、布里奶酪",
+          "zh-Hant-TW": "烤小牛肉、烤禽肉、布里起司"
+        },
+        "appellationBased": true
+      }
     }
   },
   {
@@ -312,7 +408,27 @@
           "label": "Bourgogne Wine Board",
           "url": "https://www.bourgogne-wines.com/wine-and-terroir/bourgogne-and-its-appellations/gallery_files/site/321/402/57644/57709.pdf#page=2"
         }
-      ]
+      ],
+      "guide": {
+        "sources": [
+          {
+            "label": "Bourgogne Wine Board",
+            "url": "https://www.bourgogne-wines.com/wine-and-terroir/bourgogne-and-its-appellations/tache-la%2C2458%2C9253.html?args=Y29tcF9pZD0yMjc4JmFjdGlvbj12aWV3RmljaGUmaWQ9MzIzJnw%3D"
+          }
+        ],
+        "temperature": {
+          "minC": 15,
+          "maxC": 16
+        },
+        "pairings": {
+          "ko": "북경오리, 로스트 송아지, 소스와 곁들인 사냥고기",
+          "en": "Peking duck, roast veal and game with sauce",
+          "ja": "北京ダック、仔牛のロースト、ソースを添えたジビエ",
+          "zh-Hans": "北京烤鸭、烤小牛肉、配酱汁的野味",
+          "zh-Hant-TW": "北京烤鴨、烤小牛肉、搭配醬汁的野味"
+        },
+        "appellationBased": true
+      }
     }
   },
   {
@@ -358,7 +474,27 @@
           "label": "Bourgogne Wine Board",
           "url": "https://www.bourgogne-wines.com/wine-and-terroir/bourgogne-and-its-appellations/gallery_files/site/321/402/57644/57709.pdf#page=2"
         }
-      ]
+      ],
+      "guide": {
+        "sources": [
+          {
+            "label": "Bourgogne Wine Board",
+            "url": "https://www.bourgogne-wines.com/wine-and-terroir/bourgogne-and-its-appellations/tache-la%2C2458%2C9253.html?args=Y29tcF9pZD0yMjc4JmFjdGlvbj12aWV3RmljaGUmaWQ9MzIzJnw%3D"
+          }
+        ],
+        "temperature": {
+          "minC": 15,
+          "maxC": 16
+        },
+        "pairings": {
+          "ko": "북경오리, 로스트 송아지, 소스와 곁들인 사냥고기",
+          "en": "Peking duck, roast veal and game with sauce",
+          "ja": "北京ダック、仔牛のロースト、ソースを添えたジビエ",
+          "zh-Hans": "北京烤鸭、烤小牛肉、配酱汁的野味",
+          "zh-Hant-TW": "北京烤鴨、烤小牛肉、搭配醬汁的野味"
+        },
+        "appellationBased": true
+      }
     }
   },
   {
@@ -406,7 +542,27 @@
           "label": "Decanter",
           "url": "https://www.decanter.com/wine-reviews/france/burgundy/domaine-emmanuel-rouget-vosne-romanee-1er-cru-cros-16265/"
         }
-      ]
+      ],
+      "guide": {
+        "sources": [
+          {
+            "label": "Bourgogne Wine Board",
+            "url": "https://www.bourgogne-wines.com/wine-and-terroir/bourgogne-and-its-appellations/vosne-romanee%2C2458%2C9253.html?args=Y29tcF9pZD0yMjc4JmFjdGlvbj12aWV3RmljaGUmaWQ9NDA3Jnw%3D"
+          }
+        ],
+        "temperature": {
+          "minC": 14,
+          "maxC": 16
+        },
+        "pairings": {
+          "ko": "오븐에 구운 양고기, 로스트 가금류, 에푸아스 치즈",
+          "en": "Oven-roasted lamb, roast poultry and Époisses",
+          "ja": "オーブンで焼いた子羊、ローストした鳥料理、エポワス",
+          "zh-Hans": "烤羊肉、烤禽肉、埃普瓦斯奶酪",
+          "zh-Hant-TW": "烤羊肉、烤禽肉、伊波瓦斯起司"
+        },
+        "appellationBased": true
+      }
     }
   },
   {
@@ -452,7 +608,27 @@
           "label": "Bourgogne Wine Board",
           "url": "https://www.bourgogne-wines.com/wine-and-terroir/bourgogne-and-its-appellations/vosne-romanee%2C2458%2C9253.html?args=Y29tcF9pZD0yMjc4JmFjdGlvbj12aWV3RmljaGUmaWQ9NDA3Jnw%3D"
         }
-      ]
+      ],
+      "guide": {
+        "sources": [
+          {
+            "label": "Bourgogne Wine Board",
+            "url": "https://www.bourgogne-wines.com/wine-and-terroir/bourgogne-and-its-appellations/vosne-romanee%2C2458%2C9253.html?args=Y29tcF9pZD0yMjc4JmFjdGlvbj12aWV3RmljaGUmaWQ9NDA3Jnw%3D"
+          }
+        ],
+        "temperature": {
+          "minC": 14,
+          "maxC": 16
+        },
+        "pairings": {
+          "ko": "오븐에 구운 양고기, 로스트 가금류, 에푸아스 치즈",
+          "en": "Oven-roasted lamb, roast poultry and Époisses",
+          "ja": "オーブンで焼いた子羊、ローストした鳥料理、エポワス",
+          "zh-Hans": "烤羊肉、烤禽肉、埃普瓦斯奶酪",
+          "zh-Hant-TW": "烤羊肉、烤禽肉、伊波瓦斯起司"
+        },
+        "appellationBased": true
+      }
     }
   },
   {
@@ -566,7 +742,36 @@
       ],
       "tanninTexture": "FIRM",
       "sweetness": "DRY",
-      "body": "HIGH"
+      "body": "HIGH",
+      "guide": {
+        "sources": [
+          {
+            "label": "Jeff Leve / The Wine Cellar Insider",
+            "url": "https://www.thewinecellarinsider.com/wine-tasting-note/?vintage=2016&wine=Chateau+Lafite+Rothschild"
+          },
+          {
+            "label": "Chateau Lafite Rothschild",
+            "url": "https://www.bordeaux-tradition.com/wp-content/uploads/2018/01/LR-2016-FT-GB.pdf#page=1"
+          },
+          {
+            "label": "Decanter",
+            "url": "https://www.decanter.com/wine-reviews/france/bordeaux/chateau-lafite-rothschild-pauillac-1er-cru-classe-2016-10958/"
+          }
+        ],
+        "pairings": {
+          "ko": "양고기 구이, 버섯 요리, 로스트 치킨",
+          "en": "Roast lamb, mushroom dishes and roast chicken",
+          "ja": "ローストラム、きのこ料理、ローストチキン",
+          "zh-Hans": "烤羊肉、蘑菇料理、烤鸡",
+          "zh-Hant-TW": "烤羊肉、菇類料理、烤雞"
+        },
+        "drinkingWindow": {
+          "fromYear": 2030,
+          "throughYear": 2075,
+          "attribution": "Jeff Leve / The Wine Cellar Insider"
+        },
+        "alcoholTenths": 130
+      }
     }
   },
   {
@@ -614,7 +819,27 @@
           "label": "Château Cheval Blanc vintage archive",
           "url": "https://www.chateau-cheval-blanc.com/en/vin/chateau-cheval-blanc/"
         }
-      ]
+      ],
+      "guide": {
+        "pairings": {
+          "ko": "그릴에 구운 프라임 립, 단맛을 줄인 다크초콜릿 디저트",
+          "en": "Grilled prime rib and a lightly sweetened dark-chocolate dessert",
+          "ja": "グリルしたプライムリブ、甘さを抑えたダークチョコレートのデザート",
+          "zh-Hans": "烤带骨牛排、低甜度黑巧克力甜点",
+          "zh-Hant-TW": "炭烤帶骨牛排、低甜度黑巧克力甜點"
+        },
+        "sources": [
+          {
+            "label": "Bordeaux Wine Council · Prime rib",
+            "url": "https://www.bordeaux.com/en/pairings/prime-rib/"
+          },
+          {
+            "label": "Bordeaux Wine Council · Dark chocolate",
+            "url": "https://www.bordeaux.com/en/pairings/chocolate-desserts/"
+          }
+        ],
+        "appellationBased": true
+      }
     }
   },
   {
@@ -666,7 +891,27 @@
           "url": "https://www.falstaff.com/nordics/wines/chateau-angelus-2016-chateau-angelus"
         }
       ],
-      "tannin": "HIGH"
+      "tannin": "HIGH",
+      "guide": {
+        "pairings": {
+          "ko": "그릴에 구운 프라임 립, 단맛을 줄인 다크초콜릿 디저트",
+          "en": "Grilled prime rib and a lightly sweetened dark-chocolate dessert",
+          "ja": "グリルしたプライムリブ、甘さを抑えたダークチョコレートのデザート",
+          "zh-Hans": "烤带骨牛排、低甜度黑巧克力甜点",
+          "zh-Hant-TW": "炭烤帶骨牛排、低甜度黑巧克力甜點"
+        },
+        "sources": [
+          {
+            "label": "Bordeaux Wine Council · Prime rib",
+            "url": "https://www.bordeaux.com/en/pairings/prime-rib/"
+          },
+          {
+            "label": "Bordeaux Wine Council · Dark chocolate",
+            "url": "https://www.bordeaux.com/en/pairings/chocolate-desserts/"
+          }
+        ],
+        "appellationBased": true
+      }
     }
   },
   {
@@ -712,7 +957,27 @@
           "label": "Dreyfus, Ashby & Co. — Petrus 2016",
           "url": "https://dreyfusashby.com/wp-content/uploads/2023/03/Petrus-16-TECH.pdf"
         }
-      ]
+      ],
+      "guide": {
+        "pairings": {
+          "ko": "그릴에 구운 프라임 립, 단맛을 줄인 다크초콜릿 디저트",
+          "en": "Grilled prime rib and a lightly sweetened dark-chocolate dessert",
+          "ja": "グリルしたプライムリブ、甘さを抑えたダークチョコレートのデザート",
+          "zh-Hans": "烤带骨牛排、低甜度黑巧克力甜点",
+          "zh-Hant-TW": "炭烤帶骨牛排、低甜度黑巧克力甜點"
+        },
+        "sources": [
+          {
+            "label": "Bordeaux Wine Council · Prime rib",
+            "url": "https://www.bordeaux.com/en/pairings/prime-rib/"
+          },
+          {
+            "label": "Bordeaux Wine Council · Dark chocolate",
+            "url": "https://www.bordeaux.com/en/pairings/chocolate-desserts/"
+          }
+        ],
+        "appellationBased": true
+      }
     }
   },
   {
@@ -758,7 +1023,27 @@
           "label": "François Thienpont — Le Pin",
           "url": "https://francois-thienpont.com/en/vin/le-pin-2/"
         }
-      ]
+      ],
+      "guide": {
+        "pairings": {
+          "ko": "그릴에 구운 프라임 립, 단맛을 줄인 다크초콜릿 디저트",
+          "en": "Grilled prime rib and a lightly sweetened dark-chocolate dessert",
+          "ja": "グリルしたプライムリブ、甘さを抑えたダークチョコレートのデザート",
+          "zh-Hans": "烤带骨牛排、低甜度黑巧克力甜点",
+          "zh-Hant-TW": "炭烤帶骨牛排、低甜度黑巧克力甜點"
+        },
+        "sources": [
+          {
+            "label": "Bordeaux Wine Council · Prime rib",
+            "url": "https://www.bordeaux.com/en/pairings/prime-rib/"
+          },
+          {
+            "label": "Bordeaux Wine Council · Dark chocolate",
+            "url": "https://www.bordeaux.com/en/pairings/chocolate-desserts/"
+          }
+        ],
+        "appellationBased": true
+      }
     }
   },
   {
@@ -810,7 +1095,32 @@
           "url": "https://www.falstaff.com/at/weine/chateau-la-conseillante-2016-chateau-la-conseillante"
         }
       ],
-      "tanninTexture": "FINE_GRAINED"
+      "tanninTexture": "FINE_GRAINED",
+      "guide": {
+        "pairings": {
+          "ko": "그릴에 구운 프라임 립, 단맛을 줄인 다크초콜릿 디저트",
+          "en": "Grilled prime rib and a lightly sweetened dark-chocolate dessert",
+          "ja": "グリルしたプライムリブ、甘さを抑えたダークチョコレートのデザート",
+          "zh-Hans": "烤带骨牛排、低甜度黑巧克力甜点",
+          "zh-Hant-TW": "炭烤帶骨牛排、低甜度黑巧克力甜點"
+        },
+        "sources": [
+          {
+            "label": "Bordeaux Wine Council · Prime rib",
+            "url": "https://www.bordeaux.com/en/pairings/prime-rib/"
+          },
+          {
+            "label": "Bordeaux Wine Council · Dark chocolate",
+            "url": "https://www.bordeaux.com/en/pairings/chocolate-desserts/"
+          },
+          {
+            "label": "Chateau La Conseillante",
+            "url": "https://www.la-conseillante.com/wp-content/uploads/2021/04/Technical-data-La-Conseillante-2016.pdf"
+          }
+        ],
+        "appellationBased": true,
+        "alcoholTenths": 140
+      }
     }
   },
   {
@@ -887,10 +1197,49 @@
         {
           "label": "DoctorWine",
           "url": "https://www.doctorwine.wine/degustazioni/verticale/un-secolo-di-monfortino-di-giacomo-conterno-verticale-storica/"
+        },
+        {
+          "label": "Visit Langhe Monferrato Roero",
+          "url": "https://www.visitlmr.it/en/vini/barolo-docg"
         }
       ],
       "tanninTexture": "FINE_GRAINED",
-      "body": "HIGH"
+      "body": "HIGH",
+      "guide": {
+        "sources": [
+          {
+            "label": "Antonio Galloni / Vinous",
+            "url": "https://v1.vinous.com/wines/giacomo-conterno-2015-barolo-riserva-monfortino-f4e281c2-88a9-4283-b290-e34c7c31b6ce"
+          },
+          {
+            "label": "Visit Langhe Monferrato Roero",
+            "url": "https://www.visitlmr.it/en/vini/barolo-docg"
+          },
+          {
+            "label": "Fidelis",
+            "url": "https://aste.fidelisaste.com/it/asta-0019-1/vini-e-distillati.asp?pag=2"
+          }
+        ],
+        "temperature": {
+          "minC": 18,
+          "maxC": 20
+        },
+        "pairings": {
+          "ko": "사슴고기, 구운 가금류, 풍미가 진한 숙성 치즈",
+          "en": "Venison, roast poultry and strongly flavoured aged cheese",
+          "ja": "鹿肉、ローストした鳥料理、風味豊かな熟成チーズ",
+          "zh-Hans": "鹿肉、烤禽肉、风味浓郁的熟成奶酪",
+          "zh-Hant-TW": "鹿肉、烤禽肉、風味濃厚的熟成起司"
+        },
+        "drinkingWindow": {
+          "fromYear": 2025,
+          "throughYear": 2045,
+          "attribution": "Antonio Galloni / Vinous"
+        },
+        "alcoholTenths": 145,
+        "appellationBased": true
+      },
+      "sweetness": "DRY"
     }
   },
   {
@@ -935,7 +1284,20 @@
           "label": "DIPRIMSA",
           "url": "https://www.diprimsa.es/anada-producto/pingus-2016/"
         }
-      ]
+      ],
+      "guide": {
+        "sources": [
+          {
+            "label": "DIPRIMSA",
+            "url": "https://www.diprimsa.es/anada-producto/pingus-2016/"
+          }
+        ],
+        "temperature": {
+          "minC": 16,
+          "maxC": 18
+        },
+        "alcoholTenths": 140
+      }
     }
   },
   {
@@ -981,7 +1343,20 @@
           "label": "Tempos Vega Sicilia",
           "url": "https://temposvegasicilia.com/en/wine/234/unico/2016"
         }
-      ]
+      ],
+      "guide": {
+        "sources": [
+          {
+            "label": "Tempos Vega Sicilia",
+            "url": "https://www.temposvegasicilia.com/f/en/wine/unico-en-1741.pdf#page=1"
+          }
+        ],
+        "temperature": {
+          "minC": 18,
+          "maxC": 18
+        },
+        "alcoholTenths": 145
+      }
     }
   },
   {
@@ -1086,7 +1461,42 @@
           "label": "Opus One Winery",
           "url": "https://www.opusonewinery.com/opus-one-2016/"
         }
-      ]
+      ],
+      "guide": {
+        "sources": [
+          {
+            "label": "Antonio Galloni / Vinous",
+            "url": "https://v1.vinous.com/producers/opus-one?article_id=2065"
+          },
+          {
+            "label": "Opus One",
+            "url": "https://www.opusonewinery.com/flip-2018/Opus-2018-Vintage-Release.2021.07.19.pdf#page=15"
+          },
+          {
+            "label": "Napa Valley Vintners",
+            "url": "https://wine.napavintners.com/wine/cabernet-sauvignon"
+          }
+        ],
+        "temperature": {
+          "minC": 16,
+          "maxC": 20
+        },
+        "pairings": {
+          "ko": "스테이크, 버섯 리소토, 숙성 치즈",
+          "en": "Steak, mushroom risotto and aged cheese",
+          "ja": "ステーキ、きのこのリゾット、熟成チーズ",
+          "zh-Hans": "牛排、蘑菇烩饭、陈年奶酪",
+          "zh-Hant-TW": "牛排、蘑菇燉飯、熟成起司"
+        },
+        "drinkingWindow": {
+          "fromYear": 2026,
+          "throughYear": 2036,
+          "attribution": "Antonio Galloni / Vinous"
+        },
+        "alcoholTenths": 145,
+        "appellationBased": true
+      },
+      "tanninTexture": "FINE_GRAINED"
     }
   },
   {
@@ -1135,7 +1545,32 @@
           "label": "Decanter",
           "url": "https://www.decanter.com/wine-reviews/usa/california/harlan-estate-napa-valley-california-usa-2016-47301/"
         }
-      ]
+      ],
+      "guide": {
+        "sources": [
+          {
+            "label": "Decanter",
+            "url": "https://www.decanter.com/wine-reviews/usa/california/harlan-estate-napa-valley-california-usa-2016-47301/"
+          },
+          {
+            "label": "Napa Valley Vintners",
+            "url": "https://wine.napavintners.com/wine/cabernet-sauvignon"
+          }
+        ],
+        "temperature": {
+          "minC": 16,
+          "maxC": 20
+        },
+        "pairings": {
+          "ko": "스테이크, 버섯 리소토, 숙성 치즈",
+          "en": "Steak, mushroom risotto and aged cheese",
+          "ja": "ステーキ、きのこのリゾット、熟成チーズ",
+          "zh-Hans": "牛排、蘑菇烩饭、陈年奶酪",
+          "zh-Hant-TW": "牛排、蘑菇燉飯、熟成起司"
+        },
+        "alcoholTenths": 145,
+        "appellationBased": true
+      }
     }
   },
   {
@@ -1239,13 +1674,51 @@
       "sources": [
         {
           "label": "Krug",
-          "url": "https://www.krug.com/en-gb/krug-id/414076"
+          "url": "https://www.krug.com/en-us/champagne/krug-grande-cuvee-164eme-edition"
         },
         {
           "label": "Decanter",
           "url": "https://www.decanter.com/wine-reviews/france/champagne/krug-grande-cuvee-164eme-edition-champagne-france-13781"
+        },
+        {
+          "label": "John Gilman / View From the Cellar",
+          "url": "https://www.polanerselections.com/wp-content/uploads/2021/09/View_From_the_Cellar_92_Mar-Apr_2021.pdf#page=138"
         }
-      ]
+      ],
+      "guide": {
+        "sources": [
+          {
+            "label": "Krug",
+            "url": "https://www.krug.com/en-us/champagne/krug-grande-cuvee-164eme-edition"
+          },
+          {
+            "label": "Krug bottle label",
+            "url": "https://www.krug.com/sites/default/files/node/champagne/field_image/Krug-Grande-Cuvee-164eme-Edition.png"
+          },
+          {
+            "label": "Essi Avellan MW / Club Oenologique",
+            "url": "https://cdn.cluboenologique.com/wp-content/uploads/2022/05/04104510/CO11_REV5_Krug.pdf#page=3"
+          }
+        ],
+        "temperature": {
+          "minC": 9,
+          "maxC": 12
+        },
+        "pairings": {
+          "ko": "숙성 파르미자노, 굴, 구운 새우",
+          "en": "Aged Parmigiano, oysters and grilled shrimp",
+          "ja": "熟成パルミジャーノ、牡蠣、焼きエビ",
+          "zh-Hans": "陈年帕尔马干酪、牡蛎、烤虾",
+          "zh-Hant-TW": "熟成帕瑪森起司、牡蠣、烤蝦"
+        },
+        "drinkingWindow": {
+          "fromYear": 2022,
+          "throughYear": 2040,
+          "attribution": "Essi Avellan MW / Club Oenologique"
+        },
+        "alcoholTenths": 125
+      },
+      "acidity": "HIGH"
     }
   },
   {
@@ -1336,9 +1809,47 @@
         {
           "label": "Falstaff",
           "url": "https://www.falstaff.com/en/wines/champagne-krug-2008-champagne-krug-blanc-de-blancs-clos-du-mesnil-brut"
+        },
+        {
+          "label": "JamesSuckling.com",
+          "url": "https://www.jamessuckling.com/wine-tasting-reports/champagne-annual-report-terroir-and-innovation-keep-the-bubbles-flowing"
         }
       ],
-      "sweetness": "DRY"
+      "sweetness": "DRY",
+      "guide": {
+        "sources": [
+          {
+            "label": "Krug",
+            "url": "https://www.krug.com/en-int/champagne/krug-clos-du-mesnil-2008"
+          },
+          {
+            "label": "Krug bottle label",
+            "url": "https://www.krug.com/sites/default/files/node/champagne/field_image/Krug-Clos-du-Mesnil-2008_0.png"
+          },
+          {
+            "label": "Vinous",
+            "url": "https://vinous.com/wines/krug-clos-du-mesnil/2008"
+          }
+        ],
+        "temperature": {
+          "minC": 9,
+          "maxC": 12
+        },
+        "pairings": {
+          "ko": "레몬 버터를 곁들인 넙치, 굴, 로스트 뿔닭",
+          "en": "Halibut with lemon butter, oysters and roast guinea fowl",
+          "ja": "レモンバターを添えたオヒョウ、牡蠣、ホロホロ鳥のロースト",
+          "zh-Hans": "柠檬黄油比目鱼、牡蛎、烤珍珠鸡",
+          "zh-Hant-TW": "檸檬奶油比目魚、牡蠣、烤珠雞"
+        },
+        "drinkingWindow": {
+          "fromYear": 2026,
+          "throughYear": 2048,
+          "attribution": "Vinous"
+        },
+        "alcoholTenths": 125
+      },
+      "acidity": "HIGH"
     }
   },
   {
@@ -1383,8 +1894,39 @@
         {
           "label": "Louis Roederer",
           "url": "https://app.louis-roederer.com/QR/01/07/-/2008/R/"
+        },
+        {
+          "label": "Michael Edwards / Decanter",
+          "url": "https://www.decanter.com/premium/cristal-2008-champagne-launched-395852/"
         }
-      ]
+      ],
+      "guide": {
+        "sources": [
+          {
+            "label": "Louis Roederer",
+            "url": "https://app.louis-roederer.com/QR/01/07/-/2008/R/"
+          },
+          {
+            "label": "Louis Roederer serving guide",
+            "url": "https://app.louis-roederer.com/our-tips/degustation"
+          },
+          {
+            "label": "Vinous",
+            "url": "https://vinous.com/wines/roederer-cristal/2008"
+          }
+        ],
+        "temperature": {
+          "minC": 9,
+          "maxC": 12
+        },
+        "drinkingWindow": {
+          "fromYear": 2024,
+          "throughYear": 2058,
+          "attribution": "Vinous"
+        },
+        "dosageTenths": 80
+      },
+      "acidity": "HIGH"
     }
   },
   {
@@ -1431,7 +1973,20 @@
           "url": "https://www.champagne-bollinger.com/en/wine/vieilles-vignes-francaises-2008/"
         }
       ],
-      "sweetness": "DRY"
+      "sweetness": "DRY",
+      "guide": {
+        "sources": [
+          {
+            "label": "Bollinger",
+            "url": "https://www.champagne-bollinger.com/en/wine/vieilles-vignes-francaises-2008/"
+          }
+        ],
+        "temperature": {
+          "minC": 10,
+          "maxC": 12
+        },
+        "dosageTenths": 60
+      }
     }
   },
   {
@@ -1478,7 +2033,37 @@
           "label": "Champagne Bollinger",
           "url": "https://www.champagne-bollinger.com/en/wine/bollinger-rd-2008/"
         }
-      ]
+      ],
+      "guide": {
+        "sources": [
+          {
+            "label": "Bollinger",
+            "url": "https://www.champagne-bollinger.com/en/wine/bollinger-rd-2008/"
+          },
+          {
+            "label": "Richard Juhlin / Champagne Club",
+            "url": "https://www.champagneclub.com/bollinger-r-d-08-launch-in-sweden/"
+          }
+        ],
+        "temperature": {
+          "minC": 12,
+          "maxC": 12
+        },
+        "pairings": {
+          "ko": "가리비와 피에몬테 헤이즐넛",
+          "en": "Scallops and Piedmont hazelnuts",
+          "ja": "ホタテとピエモンテ産ヘーゼルナッツ",
+          "zh-Hans": "扇贝和皮埃蒙特榛子",
+          "zh-Hant-TW": "干貝與皮埃蒙特榛果"
+        },
+        "dosageTenths": 30,
+        "drinkingWindow": {
+          "fromYear": 2024,
+          "throughYear": 2030,
+          "attribution": "Richard Juhlin / Champagne Club"
+        }
+      },
+      "acidity": "HIGH"
     }
   }
 ]
