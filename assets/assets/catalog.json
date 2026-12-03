@@ -30,8 +30,91 @@
           "zh-Hans": "埃德温·沃斯在桶样品鉴中留意到酒体的力量与深度、鲜活的酸度，以及悠长的余味。",
           "zh-Hant-TW": "艾德溫・沃斯在桶樣試飲中留意到酒體的力量與深度、鮮活的酸度，以及綿長的尾韻。"
         }
+      },
+      {
+        "url": "https://www.burghound.com/wordpress/wp-content/uploads/Issue-69-Burgundy-Sample-for-Website.pdf#page=78",
+        "byline": "Allen Meadows",
+        "publisher": "Burghound",
+        "role": "critic",
+        "sourceLanguageTag": "en",
+        "summaries": {
+          "ko": "붉고 짙은 커런트에 흙과 꽃의 향이 겹칩니다. 농밀한 맛과 미네랄 여운 속에서 힘과 균형이 공존한다고 봤습니다.",
+          "en": "Meadows found red and dark currants layered with earth and flowers. A concentrated palate and mineral finish combine power with balance.",
+          "ja": "赤と黒のカシスに土と花の香りが重なり、凝縮した味わいとミネラルの余韻に力強さと均衡を見いだしました。",
+          "zh-Hans": "红色和深色醋栗带出泥土与花香，浓郁的口感与矿物余韵兼具力量和平衡。",
+          "zh-Hant-TW": "紅色與深色醋栗帶出泥土和花香，濃郁口感與礦物尾韻兼具力量和平衡。"
+        }
+      },
+      {
+        "url": "https://www.falstaff.com/en/wines/domaine-armand-rousseau-2016-chambertin-grand-cru-1",
+        "byline": "Peter Moser",
+        "publisher": "Falstaff",
+        "role": "critic",
+        "sourceLanguageTag": "en",
+        "summaries": {
+          "ko": "산딸기와 체리, 꽃 향에 생생한 산미가 이어집니다. 흑연과 짭짤한 미네랄을 연상시키는 여운이 길다고 평했습니다.",
+          "en": "Moser found red woodland berries, cherry and flowers, carried by lively acidity into a long graphite and saline finish.",
+          "ja": "野いちごやチェリー、花の香りに鮮やかな酸が続き、黒鉛を思わせるほのかな塩味の余韻が長いと評しています。",
+          "zh-Hans": "野生红莓、樱桃和花香伴随鲜明酸度，余韵绵长，带有石墨和淡淡咸味。",
+          "zh-Hant-TW": "野生紅莓、櫻桃和花香伴隨鮮明酸度，餘韻綿長，帶有石墨和淡淡鹹味。"
+        }
+      },
+      {
+        "url": "https://www.jancisrobinson.com/tastings/34931",
+        "byline": "Jancis Robinson MW",
+        "publisher": "JancisRobinson.com",
+        "role": "critic",
+        "sourceLanguageTag": "en",
+        "summaries": {
+          "ko": "응축감과 풍부함을 갖춘 와인으로, 단단한 인상 속에서도 표현력이 살아 있다고 봤습니다.",
+          "en": "Robinson found it tightly concentrated and rich, yet already expressive.",
+          "ja": "凝縮感と豊かさを持ち、引き締まった印象の中にも表現力があると見ました。",
+          "zh-Hans": "罗宾逊认为酒体紧致浓郁，同时保有鲜明的表现力。",
+          "zh-Hant-TW": "羅賓遜認為酒體緊緻濃郁，同時保有鮮明的表現力。"
+        }
+      },
+      {
+        "url": "https://v1.vinous.com/producers/domaine-armand-rousseau-10bd587d-89c1-4acc-8d67-ffc821215cfc?article_id=4342",
+        "byline": "Neal Martin",
+        "publisher": "Vinous",
+        "role": "critic",
+        "sourceLanguageTag": "en",
+        "summaries": {
+          "ko": "붉은 베리와 마른 장미, 옅은 담배 향이 겹칩니다. 미디엄 바디에 타닌의 결이 곱고, 여운까지 긴장감이 이어진다고 평가했습니다.",
+          "en": "Martin found red berries, dried rose and a touch of tobacco. A medium body and fine-grained tannins carry a taut, balanced finish.",
+          "ja": "赤いベリー、乾いたバラ、ほのかなタバコが重なり、ミディアムボディときめ細かなタンニンから張りのある余韻に続くと評しています。",
+          "zh-Hans": "红色浆果、干玫瑰和淡淡的烟草香彼此交叠。中等酒体与细腻单宁让收尾保持张力与平衡。",
+          "zh-Hant-TW": "紅色莓果、乾燥玫瑰與淡淡的菸草香交疊。中等酒體與細緻單寧讓尾韻保有張力與平衡。"
+        }
       }
-    ]
+    ],
+    "locality": "Gevrey-Chambertin",
+    "profile": {
+      "grapes": [
+        "Pinot Noir"
+      ],
+      "sweetness": "DRY",
+      "body": "MEDIUM",
+      "sources": [
+        {
+          "label": "Domaine Armand Rousseau",
+          "url": "https://mobile.domaine-rousseau.com/pdf.php?locale=en&wine_id=chambertin"
+        },
+        {
+          "label": "Decanter",
+          "url": "https://www.decanter.com/wine-reviews/france/burgundy/domaine-armand-rousseau-gevrey-chambertin-chambertin-grand-16235/"
+        },
+        {
+          "label": "Bourgogne Wine Board",
+          "url": "https://www.bourgogne-wines.com/wine-and-terroir/bourgogne-and-its-appellations/chambertin%2C2458%2C9253.html?args=Y29tcF9pZD0yMjc4JmFjdGlvbj12aWV3RmljaGUmaWQ9MjY0Jnw%3D"
+        },
+        {
+          "label": "Vinous",
+          "url": "https://v1.vinous.com/producers/domaine-armand-rousseau-10bd587d-89c1-4acc-8d67-ffc821215cfc?article_id=4342"
+        }
+      ],
+      "tanninTexture": "FINE_GRAINED"
+    }
   },
   {
     "productId": "ece63ad7-6c98-5f4e-b22e-228bc5d05bec",
@@ -65,7 +148,24 @@
           "zh-Hant-TW": "威廉・凱利在裝瓶後試飲時辨出了覆盆莓、酸櫻桃、花香和泥土氣息，並認為細緻的單寧與酸度撐起了凝聚的風味。"
         }
       }
-    ]
+    ],
+    "locality": "Gevrey-Chambertin",
+    "profile": {
+      "grapes": [
+        "Pinot Noir"
+      ],
+      "sources": [
+        {
+          "label": "Domaine Armand Rousseau",
+          "url": "https://mobile.domaine-rousseau.com/pdf.php?locale=en&wine_id=gevrey-chambertin-clos-saint-jacques"
+        },
+        {
+          "label": "The Wine Advocate · via Berry Bros. & Rudd",
+          "url": "https://www.bbr.com/products-20161057092-2016-gevrey-chambertin-clos-st-jacques-1er-cru-domaine-armand-rousseau-burgundy"
+        }
+      ],
+      "tanninTexture": "FINE_GRAINED"
+    }
   },
   {
     "productId": "c3bf5261-6565-5903-ae10-2edac222cb7b",
@@ -99,7 +199,24 @@
           "zh-Hant-TW": "比爾・南森留意到純淨的覆盆莓香氣、扎實的單寧和帶礦物感的尾韻。他認為鮮活感讓豐厚的風味保持平衡。"
         }
       }
-    ]
+    ],
+    "locality": "Chambolle-Musigny",
+    "profile": {
+      "grapes": [
+        "Pinot Noir"
+      ],
+      "sources": [
+        {
+          "label": "Bourgogne Wine Board",
+          "url": "https://www.bourgogne-wines.com/wine-and-terroir/bourgogne-and-its-appellations/gallery_files/site/321/402/79294/79795.pdf#page=2"
+        },
+        {
+          "label": "Burgundy Report",
+          "url": "https://www.burgundy-report.com/burgundy-report-extra/11-2017/de-vogue-2016/"
+        }
+      ],
+      "tannin": "HIGH"
+    }
   },
   {
     "productId": "ac17d395-18aa-532f-a267-b699e896f8a2",
@@ -133,7 +250,24 @@
           "zh-Hant-TW": "尼爾・馬丁在盲飲中留意到鮮明的紅色果香、玫瑰與石質氣息，以及格外細緻的單寧。"
         }
       }
-    ]
+    ],
+    "locality": "Chambolle-Musigny",
+    "profile": {
+      "grapes": [
+        "Pinot Noir"
+      ],
+      "sources": [
+        {
+          "label": "Domaine Georges Roumier",
+          "url": "https://www.roumier.com/fr_FR/vin/chambolle-musigny-1er-cru-les-amoureuses"
+        },
+        {
+          "label": "Vinous",
+          "url": "https://vinous.com/wines/domaine-georges-roumier-chambolle-musigny-les-amoureuses-1er-cru/2016"
+        }
+      ],
+      "tanninTexture": "FINE_GRAINED"
+    }
   },
   {
     "productId": "d5692abe-a63d-5e41-b35b-e3579c65b3dc",
@@ -167,7 +301,19 @@
           "zh-Hant-TW": "比爾・南森留意到深邃的花香、若有似無的鹹香，以及格外持久的尾韻。他尤其欣賞入口後風味的清晰度。"
         }
       }
-    ]
+    ],
+    "locality": "Vosne-Romanée",
+    "profile": {
+      "grapes": [
+        "Pinot Noir"
+      ],
+      "sources": [
+        {
+          "label": "Bourgogne Wine Board",
+          "url": "https://www.bourgogne-wines.com/wine-and-terroir/bourgogne-and-its-appellations/gallery_files/site/321/402/57644/57709.pdf#page=2"
+        }
+      ]
+    }
   },
   {
     "productId": "5fe3e14c-441c-5850-a134-99a002687359",
@@ -201,7 +347,19 @@
           "zh-Hant-TW": "亞當・布雷特－史密斯在紅色與深色果香中聞到了茶香。他認為風味集中而口感柔順，尾韻綿長。"
         }
       }
-    ]
+    ],
+    "locality": "Vosne-Romanée",
+    "profile": {
+      "grapes": [
+        "Pinot Noir"
+      ],
+      "sources": [
+        {
+          "label": "Bourgogne Wine Board",
+          "url": "https://www.bourgogne-wines.com/wine-and-terroir/bourgogne-and-its-appellations/gallery_files/site/321/402/57644/57709.pdf#page=2"
+        }
+      ]
+    }
   },
   {
     "productId": "8d880bed-3d67-552a-8687-ebfdb1c9de39",
@@ -235,7 +393,21 @@
           "zh-Hant-TW": "尼爾・馬丁發現，隨著酒在杯中舒展，黑莓、覆盆莓、淡淡的紫羅蘭香與清涼的石質氣息逐漸浮現。"
         }
       }
-    ]
+    ],
+    "locality": "Vosne-Romanée",
+    "profile": {
+      "grapes": [
+        "Pinot Noir"
+      ],
+      "sweetness": "DRY",
+      "body": "MEDIUM",
+      "sources": [
+        {
+          "label": "Decanter",
+          "url": "https://www.decanter.com/wine-reviews/france/burgundy/domaine-emmanuel-rouget-vosne-romanee-1er-cru-cros-16265/"
+        }
+      ]
+    }
   },
   {
     "productId": "d102803c-77d4-57c0-b7e0-d0fb8e8a6ad5",
@@ -269,7 +441,19 @@
           "zh-Hant-TW": "比爾・南森尤其欣賞香氣的深度、平衡感，以及在口中逐漸舒展的風味。"
         }
       }
-    ]
+    ],
+    "locality": "Vosne-Romanée",
+    "profile": {
+      "grapes": [
+        "Pinot Noir"
+      ],
+      "sources": [
+        {
+          "label": "Bourgogne Wine Board",
+          "url": "https://www.bourgogne-wines.com/wine-and-terroir/bourgogne-and-its-appellations/vosne-romanee%2C2458%2C9253.html?args=Y29tcF9pZD0yMjc4JmFjdGlvbj12aWV3RmljaGUmaWQ9NDA3Jnw%3D"
+        }
+      ]
+    }
   },
   {
     "productId": "dc600767-8b31-54cd-971e-107a3dbe134c",
@@ -302,8 +486,88 @@
           "zh-Hans": "莫泽闻到黑色浆果、樱桃、烟草和糖渍柑橘皮的气息。他认为紧实的单宁支撑着鲜活的口感，矿物感与樱桃风味在收尾时久久不散。",
           "zh-Hant-TW": "莫澤在黑色莓果與櫻桃香氣中，辨出菸草與糖漬柑橘皮。他認為紮實的單寧撐起鮮活口感，尾韻還留有礦物感與櫻桃風味。"
         }
+      },
+      {
+        "url": "https://www.jamessuckling.com/shared/uploads/2019/04/PRESTIGE-2019-04-James-Suckling_compress.pdf#page=2",
+        "byline": "James Suckling",
+        "publisher": "JamesSuckling.com",
+        "role": "critic",
+        "sourceLanguageTag": "en",
+        "summaries": {
+          "ko": "으깬 베리와 담뱃잎, 젖은 흙을 떠올리는 향이 어우러집니다. 탄탄한 타닌이 긴 여운을 이끈다고 평가했습니다.",
+          "en": "Suckling found crushed berries, tobacco leaf and damp earth, with firm tannins carrying the finish.",
+          "ja": "つぶしたベリー、タバコの葉、湿った土が重なり、引き締まったタンニンが余韻を支えると評しました。",
+          "zh-Hans": "揉碎的浆果、烟叶和湿润泥土交织，紧实单宁支撑悠长余韵。",
+          "zh-Hant-TW": "揉碎的莓果、菸葉和濕潤泥土交織，緊實單寧支撐悠長尾韻。"
+        }
+      },
+      {
+        "url": "https://www.decanter.com/premium/best-pauillac-2016-wines-367017/",
+        "byline": "Jane Anson",
+        "publisher": "Decanter",
+        "role": "critic",
+        "sourceLanguageTag": "en",
+        "summaries": {
+          "ko": "병입 초기에도 잘 익은 블랙베리의 풍부한 과실 향이 선명하다고 평가했습니다.",
+          "en": "Anson found the perfume of ripe blackberry already clear early in bottle.",
+          "ja": "瓶詰めから間もない段階で、熟したブラックベリーの香りがはっきりしていると評しました。",
+          "zh-Hans": "安森认为在装瓶初期，成熟黑莓的果香就已相当清晰。",
+          "zh-Hant-TW": "安森認為裝瓶初期，成熟黑莓的果香便已相當鮮明。"
+        }
+      },
+      {
+        "url": "https://www.jancisrobinson.com/tasting-notes/ch-lafite-rothschild-2016-pauillac",
+        "byline": "Jancis Robinson MW",
+        "publisher": "JancisRobinson.com",
+        "role": "critic",
+        "sourceLanguageTag": "en",
+        "summaries": {
+          "ko": "짙은 진홍빛을 띠며, 시음 당시 향은 아직 뚜렷하게 열리지 않았다고 평가했습니다.",
+          "en": "Robinson noted its deep crimson colour and found the nose still closed at the tasting.",
+          "ja": "深い真紅の色合いで、試飲時の香りはまだ開き切っていなかったと述べています。",
+          "zh-Hans": "罗宾逊注意到色泽深红，品鉴当时香气仍未充分展开。",
+          "zh-Hant-TW": "羅賓遜注意到色澤深紅，品飲當時香氣尚未充分展開。"
+        }
+      },
+      {
+        "url": "https://www.decanter.com/wine/bordeauxs-2016-vintage-revisiting-and-retasting-10-years-on/",
+        "byline": "Gareth Birchley",
+        "publisher": "Decanter",
+        "role": "critic",
+        "sourceLanguageTag": "en",
+        "summaries": {
+          "ko": "10년 후 다시 시음했을 때 향은 처음에 절제돼 있지만, 입안에서는 어두운 과실과 농축감이 드러나며 구조가 정교하다고 평가했습니다.",
+          "en": "At the ten-year retasting, Birchley found a restrained nose followed by concentrated dark fruit and a precise structure.",
+          "ja": "10年後の再試飲では、香りは控えめながら、口に含むと黒い果実の凝縮感と精緻な骨格が現れると評しました。",
+          "zh-Hans": "十年后重品时，闻香初显内敛，入口则有集中的深色水果和精致结构。",
+          "zh-Hant-TW": "十年後重品時，香氣初顯內斂，入口則有集中的深色水果與精緻結構。"
+        }
       }
-    ]
+    ],
+    "locality": "Pauillac",
+    "profile": {
+      "grapes": [
+        "Cabernet Sauvignon",
+        "Merlot"
+      ],
+      "sources": [
+        {
+          "label": "Domaines Barons de Rothschild Lafite",
+          "url": "https://www.lafite.com/domaines/chateau-lafite-rothschild/taste/"
+        },
+        {
+          "label": "Falstaff",
+          "url": "https://www.falstaff.com/en/wines/chateau-lafite-rothschild-2016-chateau-lafite-rothschild"
+        },
+        {
+          "label": "Decanter",
+          "url": "https://www.decanter.com/wine-reviews/france/bordeaux/chateau-lafite-rothschild-pauillac-1er-cru-classe-2016-10958/"
+        }
+      ],
+      "tanninTexture": "FIRM",
+      "sweetness": "DRY",
+      "body": "HIGH"
+    }
   },
   {
     "productId": "3a2531de-6af4-56af-8914-06322a82bfd3",
@@ -337,7 +601,21 @@
           "zh-Hant-TW": "莫澤聞到黑櫻桃、甘草與香草氣息。他認為單寧融入緊密的酒體，熟果、巧克力和礦物感在尾韻中浮現。"
         }
       }
-    ]
+    ],
+    "locality": "Saint-Émilion",
+    "profile": {
+      "grapes": [
+        "Merlot",
+        "Cabernet Franc",
+        "Cabernet Sauvignon"
+      ],
+      "sources": [
+        {
+          "label": "Château Cheval Blanc vintage archive",
+          "url": "https://www.chateau-cheval-blanc.com/en/vin/chateau-cheval-blanc/"
+        }
+      ]
+    }
   },
   {
     "productId": "190eb037-767b-5e4f-a9fd-63c5aa4dc5f3",
@@ -371,7 +649,25 @@
           "zh-Hant-TW": "莫澤從深色莓果與花香中辨出丁香和小豆蔻。口感緊實，單寧逐漸增強，尾韻帶著黑莓與礦物感。"
         }
       }
-    ]
+    ],
+    "locality": "Saint-Émilion",
+    "profile": {
+      "grapes": [
+        "Merlot",
+        "Cabernet Franc"
+      ],
+      "sources": [
+        {
+          "label": "Angélus vintage archive",
+          "url": "https://www.angelus.com/en/all-vintages.html"
+        },
+        {
+          "label": "Falstaff",
+          "url": "https://www.falstaff.com/nordics/wines/chateau-angelus-2016-chateau-angelus"
+        }
+      ],
+      "tannin": "HIGH"
+    }
   },
   {
     "productId": "179e3c63-8a02-51db-9a5f-fec6288aa577",
@@ -405,7 +701,19 @@
           "zh-Hant-TW": "莫澤在深色果香中也辨出蔓越莓、甘草與橙皮。紮實的結構中仍有鮮活感，尾韻帶有鮮味與礦物感。"
         }
       }
-    ]
+    ],
+    "locality": "Pomerol",
+    "profile": {
+      "grapes": [
+        "Merlot"
+      ],
+      "sources": [
+        {
+          "label": "Dreyfus, Ashby & Co. — Petrus 2016",
+          "url": "https://dreyfusashby.com/wp-content/uploads/2023/03/Petrus-16-TECH.pdf"
+        }
+      ]
+    }
   },
   {
     "productId": "cf52b545-23fd-5981-9b1d-1252fed56b4d",
@@ -439,7 +747,19 @@
           "zh-Hant-TW": "薩克林在2016年份波爾多的裝瓶後試飲報告中，將里鵬列為八款獲得100分的葡萄酒之一。他特別肯定這組酒鮮明的個性與結構。"
         }
       }
-    ]
+    ],
+    "locality": "Pomerol",
+    "profile": {
+      "grapes": [
+        "Merlot"
+      ],
+      "sources": [
+        {
+          "label": "François Thienpont — Le Pin",
+          "url": "https://francois-thienpont.com/en/vin/le-pin-2/"
+        }
+      ]
+    }
   },
   {
     "productId": "c5b9c4ff-63ed-5aa6-882f-ffda42baa45e",
@@ -473,7 +793,25 @@
           "zh-Hant-TW": "莫澤辨出黑色莓果、糖漬紫羅蘭和熟櫻桃的香氣。他認為口感圓潤、單寧細緻，尾韻浮現巧克力與西梅乾風味。"
         }
       }
-    ]
+    ],
+    "locality": "Pomerol",
+    "profile": {
+      "grapes": [
+        "Merlot",
+        "Cabernet Franc"
+      ],
+      "sources": [
+        {
+          "label": "Château La Conseillante — 2016 grand vin technical sheet",
+          "url": "https://www.la-conseillante.com/wp-content/uploads/2021/04/Technical-data-La-Conseillante-2016.pdf"
+        },
+        {
+          "label": "Falstaff",
+          "url": "https://www.falstaff.com/at/weine/chateau-la-conseillante-2016-chateau-la-conseillante"
+        }
+      ],
+      "tanninTexture": "FINE_GRAINED"
+    }
   },
   {
     "productId": "d9797020-0119-5172-bf11-a422c4350e23",
@@ -506,8 +844,54 @@
           "zh-Hans": "ALMA–AIS的品鉴资料着重提到薄荷、紫罗兰和甘草香气。酸度与单宁支撑起强劲而平衡的口感，鲜味在收尾时持续许久。",
           "zh-Hant-TW": "ALMA–AIS的品飲資料特別提到薄荷、紫羅蘭與甘草香氣。酸度和單寧撐起有力而平衡的口感，鮮味在尾韻中持續。"
         }
+      },
+      {
+        "url": "https://www.doctorwine.wine/degustazioni/verticale/un-secolo-di-monfortino-di-giacomo-conterno-verticale-storica/",
+        "byline": "Marco Manzoli",
+        "publisher": "DoctorWine",
+        "role": "critic",
+        "sourceLanguageTag": "it",
+        "summaries": {
+          "ko": "장미와 제비꽃에 가죽, 담배와 카카오 향이 겹칩니다. 힘 있고 묵직한 질감에 타닌의 결이 곱다고 평했습니다.",
+          "en": "Manzoli found rose and violet with leather, tobacco and cocoa. The palate combines weight and power with fine tannins.",
+          "ja": "バラやスミレに革、タバコ、カカオが重なり、重厚さときめ細かなタンニンが共存すると評しました。",
+          "zh-Hans": "玫瑰与紫罗兰混合皮革、烟草和可可，口感厚重有力，单宁细腻。",
+          "zh-Hant-TW": "玫瑰與紫羅蘭融合皮革、菸草和可可，口感厚實有力，單寧細緻。"
+        }
+      },
+      {
+        "url": "https://www.finewinegeek.com/tn/2026-02-11_NV_Monfortino_AiFiori/",
+        "byline": "Ken Vastola",
+        "publisher": "Fine Wine Geek",
+        "role": "enthusiast",
+        "sourceLanguageTag": "en",
+        "summaries": {
+          "ko": "검은 과일과 제비꽃, 장미 향이 풍성하게 퍼집니다. 함께 시음한 앞선 빈티지보다 향이 잘 열리고 여운이 길었다고 적었습니다.",
+          "en": "In this comparative tasting, Ken found generous dark fruit, violet and rose. It opened more readily and lingered longer than the previous vintage tasted.",
+          "ja": "黒い果実やスミレ、バラの香りが豊かで、直前のヴィンテージより開きやすく余韻も長かったと記しています。",
+          "zh-Hans": "这次对比中，深色水果、紫罗兰和玫瑰香气充沛，比前一款展现更快，余韵更长。",
+          "zh-Hant-TW": "這次對照品飲中，深色水果、紫羅蘭與玫瑰香氣充沛，較前一款容易開展，餘韻更長。"
+        }
       }
-    ]
+    ],
+    "locality": "Barolo",
+    "profile": {
+      "grapes": [
+        "Nebbiolo"
+      ],
+      "sources": [
+        {
+          "label": "Antonio Galloni — Giacomo Conterno: Seven Decades of Barolo Riserva Monfortino",
+          "url": "https://v1.vinous.com/articles/giacomo-conterno-seven-decades-of-barolo-riserva-monfortino-dec-2025"
+        },
+        {
+          "label": "DoctorWine",
+          "url": "https://www.doctorwine.wine/degustazioni/verticale/un-secolo-di-monfortino-di-giacomo-conterno-verticale-storica/"
+        }
+      ],
+      "tanninTexture": "FINE_GRAINED",
+      "body": "HIGH"
+    }
   },
   {
     "productId": "76ab3a1c-0607-5a97-bfad-4fba3c974a2a",
@@ -541,7 +925,18 @@
           "zh-Hant-TW": "詹姆斯・薩克林看重它精準而含蓄的個性，將它列為他在 2019 年品飲過的西班牙葡萄酒之首。"
         }
       }
-    ]
+    ],
+    "profile": {
+      "grapes": [
+        "Tempranillo"
+      ],
+      "sources": [
+        {
+          "label": "DIPRIMSA",
+          "url": "https://www.diprimsa.es/anada-producto/pingus-2016/"
+        }
+      ]
+    }
   },
   {
     "productId": "e7cb0e07-4431-5347-bcbf-fd57756177dd",
@@ -575,7 +970,19 @@
           "zh-Hant-TW": "彼得・迪恩品出野生櫻桃與莓果風味。他認為細緻的單寧與扎實的酸度，讓柔順的口感底下藏著力道。"
         }
       }
-    ]
+    ],
+    "profile": {
+      "grapes": [
+        "Tinto Fino (Tempranillo)",
+        "Cabernet Sauvignon"
+      ],
+      "sources": [
+        {
+          "label": "Tempos Vega Sicilia",
+          "url": "https://temposvegasicilia.com/en/wine/234/unico/2016"
+        }
+      ]
+    }
   },
   {
     "productId": "041d43ec-57d8-58e3-87bf-d29884b709a5",
@@ -608,8 +1015,79 @@
           "zh-Hans": "詹姆斯·萨克林网站的公开品鉴导语提到黑醋栗、蓝莓与草本气息。",
           "zh-Hant-TW": "詹姆斯・薩克林網站的公開品飲評語提到黑醋栗、藍莓與草本香氣。"
         }
+      },
+      {
+        "url": "https://www.opusonewinery.com/opus-one-2016/",
+        "byline": "Opus One Winery",
+        "publisher": "Opus One",
+        "role": "producer",
+        "sourceLanguageTag": "en",
+        "summaries": {
+          "ko": "와이너리는 잘 익은 검은 체리와 카시스에 허브와 향신료가 더해지고, 고운 타닌 뒤로 다크 초콜릿과 에스프레소의 여운이 남는다고 설명합니다.",
+          "en": "Opus One describes ripe dark fruit, herbs and spice. Fine-grained tannins give way to dark chocolate and espresso on the finish.",
+          "ja": "ワイナリーは黒い果実、ハーブ、スパイスにきめ細かなタンニンが重なり、余韻にダークチョコレートとエスプレッソが残ると説明します。",
+          "zh-Hans": "酒庄介绍，深色水果、香草和香料伴着细腻单宁，收尾带有黑巧克力和浓缩咖啡的风味。",
+          "zh-Hant-TW": "酒莊介紹，深色水果、香草和香料伴著細緻單寧，尾韻帶有黑巧克力和濃縮咖啡的風味。"
+        }
+      },
+      {
+        "url": "https://www.jancisrobinson.com/articles/opus-one-2016-napa-valley",
+        "byline": "Richard Hemming MW",
+        "publisher": "JancisRobinson.com",
+        "role": "critic",
+        "sourceLanguageTag": "en",
+        "summaries": {
+          "ko": "나파의 풍부한 과실과 보르도풍의 차분한 풍미가 조화를 이룬다고 평가했습니다.",
+          "en": "Hemming found a balance between Napa’s generous fruit and a restrained, savoury Bordeaux character.",
+          "ja": "ナパらしい豊かな果実味とボルドーの落ち着いた旨味が調和すると評価しました。",
+          "zh-Hans": "赫明认为纳帕丰沛的果味与波尔多式内敛的鲜香相互平衡。",
+          "zh-Hant-TW": "赫明認為納帕豐沛的果味與波爾多式內斂的鮮香彼此平衡。"
+        }
+      },
+      {
+        "url": "https://www.decanter.com/premium/tasting-opus-one-vertical-1979-to-2016-424677/",
+        "byline": "Jane Anson",
+        "publisher": "Decanter",
+        "role": "critic",
+        "sourceLanguageTag": "en",
+        "summaries": {
+          "ko": "싱그러운 검은 체리에 멘톨과 유칼립투스가 겹치고 꽃 향이 두드러진다고 평했습니다.",
+          "en": "Anson noted juicy black cherry, menthol and eucalyptus, with a distinct floral lift.",
+          "ja": "みずみずしい黒いチェリーにメントールとユーカリが重なり、花の香りが際立つと評しました。",
+          "zh-Hans": "安森留意到多汁的黑樱桃、薄荷醇和桉树香气，以及清晰的花香。",
+          "zh-Hant-TW": "安森留意到多汁黑櫻桃、薄荷醇和尤加利香氣，以及鮮明花香。"
+        }
+      },
+      {
+        "url": "https://www.jancisrobinson.com/tasting-notes/opus-one-2016-napa-valley",
+        "byline": "Jancis Robinson MW",
+        "publisher": "JancisRobinson.com",
+        "role": "critic",
+        "sourceLanguageTag": "en",
+        "summaries": {
+          "ko": "진홍빛에 향의 긴장감이 느껴지며, 첫인상이 세련됐다고 평가했습니다.",
+          "en": "Robinson notes a crimson colour and an expressive nose with tension and polish.",
+          "ja": "深紅の色調と張りのある香りから、洗練された印象を受けたと述べています。",
+          "zh-Hans": "罗宾逊注意到深红色泽，香气富有张力，整体印象精致。",
+          "zh-Hant-TW": "羅賓遜注意到深紅色澤，香氣富有張力，整體印象精緻。"
+        }
       }
-    ]
+    ],
+    "profile": {
+      "grapes": [
+        "Cabernet Sauvignon",
+        "Petit Verdot",
+        "Merlot",
+        "Cabernet Franc",
+        "Malbec"
+      ],
+      "sources": [
+        {
+          "label": "Opus One Winery",
+          "url": "https://www.opusonewinery.com/opus-one-2016/"
+        }
+      ]
+    }
   },
   {
     "productId": "b3ba11f9-2d1d-53ec-be3b-d522b45af53e",
@@ -643,7 +1121,22 @@
           "zh-Hant-TW": "喬納森・克里斯塔爾迪認為，2016 年份是這場大師班最突出的酒款，尤其欣賞它的平衡感、張力，以及清楚分明的風味和質地層次。"
         }
       }
-    ]
+    ],
+    "profile": {
+      "grapes": [
+        "Cabernet Sauvignon",
+        "Cabernet Franc",
+        "Merlot"
+      ],
+      "sweetness": "DRY",
+      "body": "HIGH",
+      "sources": [
+        {
+          "label": "Decanter",
+          "url": "https://www.decanter.com/wine-reviews/usa/california/harlan-estate-napa-valley-california-usa-2016-47301/"
+        }
+      ]
+    }
   },
   {
     "productId": "bb3222fc-d6f9-57ae-8e85-b45f3e49b665",
@@ -677,8 +1170,83 @@
           "zh-Hans": "库克香槟刊载的《醇鉴》2021年品鉴评语，提到烘烤糕点与榛子的香气，以及鲜活而清晰的口感。",
           "zh-Hant-TW": "庫克香檳刊載的《Decanter》2021 年品飲評語，留意到烘烤糕點與榛果香氣，以及鮮活而輪廓清晰的口感。"
         }
+      },
+      {
+        "url": "https://www.falstaff.com/en/wines/champagne-krug-krug-grande-cuvee-164eme-edition",
+        "byline": "Peter Moser",
+        "publisher": "Falstaff",
+        "role": "critic",
+        "sourceLanguageTag": "en",
+        "summaries": {
+          "ko": "귤과 금귤, 노란 복숭아에 누가 향이 겹칩니다. 라임과 아몬드를 닮은 여운이 생기 있게 이어진다고 평했습니다.",
+          "en": "Moser found mandarin, kumquat and yellow peach alongside nougat, with a lively finish recalling lime and almond.",
+          "ja": "ミカン、金柑、黄桃にヌガーの香りが重なり、ライムとアーモンドを思わせる余韻が生き生きと続くと評しています。",
+          "zh-Hans": "柑橘、金橘和黄桃中透出牛轧糖的香气，青柠和杏仁的余韵明亮活泼。",
+          "zh-Hant-TW": "柑橘、金桔和黃桃中透出牛軋糖香氣，萊姆與杏仁的尾韻明亮活潑。"
+        }
+      },
+      {
+        "url": "https://www.jamessuckling.com/wine-tasting-reports/weekly-tasting-report-nov-2-8-a-100-point-quartet-plus-napa-bordeaux-and-beaujolais-beauties",
+        "byline": "James Suckling tasting team",
+        "publisher": "JamesSuckling.com",
+        "role": "critic",
+        "sourceLanguageTag": "en",
+        "summaries": {
+          "ko": "구조감 있는 2008년 수확분이 중심이지만, 시음 당시에는 이미 맛이 열려 있고 질감이 부드러웠다고 평가했습니다.",
+          "en": "The team found it open and smooth in texture despite the firm structure of the 2008 base.",
+          "ja": "骨格のある2008年のワインが軸ですが、試飲では味わいが開き、質感は滑らかだったと評しています。",
+          "zh-Hans": "基酒虽有2008年份鲜明的骨架，品鉴时风味已充分舒展，质感柔顺。",
+          "zh-Hant-TW": "基酒雖有2008年份鮮明的骨架，品飲時風味已舒展，質地柔順。"
+        }
+      },
+      {
+        "url": "https://cdn.cluboenologique.com/wp-content/uploads/2022/05/04104510/CO11_REV5_Krug.pdf#page=2",
+        "byline": "Essi Avellan MW",
+        "publisher": "Club Oenologique",
+        "role": "critic",
+        "sourceLanguageTag": "en",
+        "summaries": {
+          "ko": "그을린 브리오슈에 사과와 복숭아, 꿀 향이 더해집니다. 맛은 응축됐지만 입안에서는 가볍고 생기 있게 느껴졌다고 평했습니다.",
+          "en": "Avellan found charred brioche with apple, peach and honey. The palate is concentrated yet feels light on its feet and lively.",
+          "ja": "香ばしいブリオッシュにリンゴ、桃、蜂蜜が重なり、凝縮した味わいながら口当たりは軽やかで生き生きしていると評しました。",
+          "zh-Hans": "微焦的布里欧修面包带着苹果、桃和蜂蜜香气。味道浓缩，入口却轻盈活泼。",
+          "zh-Hant-TW": "微焦的布里歐麵包帶著蘋果、桃和蜂蜜香氣。滋味濃縮，入口卻輕盈活潑。"
+        }
+      },
+      {
+        "url": "https://fr.gaultmillau.com/en/wineries/krug/grande-cuvee-164eme-edition-bsa",
+        "byline": "Gault&Millau tasting panel",
+        "publisher": "Gault&Millau",
+        "role": "critic",
+        "sourceLanguageTag": "en",
+        "summaries": {
+          "ko": "아몬드와 소금에 절인 레몬 향을 꼽았습니다. 둥근 질감과 강도, 섬세함과 신선함이 균형을 이룬다고 평가했습니다.",
+          "en": "The panel noted almond and preserved lemon, finding a balance of rounded texture, intensity, finesse and freshness.",
+          "ja": "アーモンドと塩漬けレモンが香り、丸み、力強さ、繊細さ、鮮度が調和すると評しています。",
+          "zh-Hans": "评审团闻到杏仁和盐渍柠檬，认为圆润质地、力度、细腻感和清新度达到平衡。",
+          "zh-Hant-TW": "評審團聞到杏仁和鹽漬檸檬，認為圓潤質地、力度、細膩感和清新度取得平衡。"
+        }
       }
-    ]
+    ],
+    "profile": {
+      "grapes": [
+        "Pinot Noir",
+        "Chardonnay",
+        "Meunier"
+      ],
+      "sweetness": "DRY",
+      "body": "MEDIUM",
+      "sources": [
+        {
+          "label": "Krug",
+          "url": "https://www.krug.com/en-gb/krug-id/414076"
+        },
+        {
+          "label": "Decanter",
+          "url": "https://www.decanter.com/wine-reviews/france/champagne/krug-grande-cuvee-164eme-edition-champagne-france-13781"
+        }
+      ]
+    }
   },
   {
     "productId": "9f3241c3-491d-58b3-85af-e543c165bd10",
@@ -711,8 +1279,67 @@
           "zh-Hans": "《戈和米约》在预先品鉴时认为，这款酒格外年轻鲜活，带有柠檬和清新的草木气息，口感精准。",
           "zh-Hant-TW": "《Gault&Millau》在預先品飲時感受到格外年輕鮮活的酒感、檸檬與清新草木香，以及精準的口感。"
         }
+      },
+      {
+        "url": "https://www.falstaff.com/en/wines/champagne-krug-2008-champagne-krug-blanc-de-blancs-clos-du-mesnil-brut",
+        "byline": "Peter Moser",
+        "publisher": "Falstaff",
+        "role": "critic",
+        "sourceLanguageTag": "en",
+        "summaries": {
+          "ko": "라임과 아몬드 케이크, 오렌지 마멀레이드를 떠올렸습니다. 하얀 과육의 과일과 감귤이 팽팽한 질감을 타고 이어지고, 여운은 짭짤하고 허브 향이 난다고 평했습니다.",
+          "en": "Moser found lime, almond cake and orange marmalade. White stone fruit and citrus lead into a long, herbal and saline finish.",
+          "ja": "ライム、アーモンドケーキ、オレンジマーマレードの香り。白い核果と柑橘から、塩味とハーブの長い余韻へ続きます。",
+          "zh-Hans": "青柠、杏仁蛋糕和橙子果酱带出白色核果与柑橘，尾韵悠长，有咸鲜与草本气息。",
+          "zh-Hant-TW": "萊姆、杏仁蛋糕與橙皮果醬帶出白肉核果和柑橘，餘韻悠長，略帶鹹鮮與草本氣息。"
+        }
+      },
+      {
+        "url": "https://www.krug.com/en-int/champagne/krug-clos-du-mesnil-2008",
+        "byline": "James Suckling",
+        "publisher": "JamesSuckling.com",
+        "role": "critic",
+        "sourceLanguageTag": "en",
+        "summaries": {
+          "ko": "크루그에 실린 평가에서 분필과 레몬, 구운 빵 향을 짚었습니다. 촘촘한 기포와 선명한 산도가 긴 여운을 이끈다고 평가했습니다.",
+          "en": "In Krug’s published excerpt, Suckling found chalk, lemon and toast, with fine bubbles and bright acidity carrying the finish.",
+          "ja": "クリュッグ掲載の評価では白亜、レモン、トーストを挙げ、細かな泡と鮮明な酸が長い余韻を支えると評しました。",
+          "zh-Hans": "库克酒庄转载的评价提到粉笔、柠檬和烤面包，细密气泡与明亮酸度延续至收尾。",
+          "zh-Hant-TW": "庫克酒莊轉載的酒評提到粉筆、檸檬和烤麵包，細密氣泡與明亮酸度延續至尾韻。"
+        }
+      },
+      {
+        "url": "https://www.krug.com/fr/champagne/krug-clos-du-mesnil-2008",
+        "byline": "Julie Cavil",
+        "publisher": "Krug",
+        "role": "producer",
+        "sourceLanguageTag": "en",
+        "summaries": {
+          "ko": "크루그 셀러 마스터는 선명하고 섬세한 구조와 실크를 닮은 질감, 오래 남는 여운을 강조했습니다.",
+          "en": "Krug’s cellar master highlights a delicate, precise structure, silky texture and a long finish.",
+          "ja": "クリュッグの醸造責任者は、繊細で明確な骨格、絹のような質感と長い余韻を強調しています。",
+          "zh-Hans": "库克首席酿酒师强调结构精细鲜明，质感如丝，余韵持久。",
+          "zh-Hant-TW": "庫克首席釀酒師強調結構精細鮮明，質地如絲，尾韻持久。"
+        }
       }
-    ]
+    ],
+    "locality": "Le Mesnil-sur-Oger",
+    "profile": {
+      "grapes": [
+        "Chardonnay"
+      ],
+      "sources": [
+        {
+          "label": "Krug",
+          "url": "https://www.krug.com/en-int/champagne/krug-clos-du-mesnil-2008"
+        },
+        {
+          "label": "Falstaff",
+          "url": "https://www.falstaff.com/en/wines/champagne-krug-2008-champagne-krug-blanc-de-blancs-clos-du-mesnil-brut"
+        }
+      ],
+      "sweetness": "DRY"
+    }
   },
   {
     "productId": "245ec578-9331-5719-b2de-babd9799974b",
@@ -746,7 +1373,19 @@
           "zh-Hant-TW": "麥可・愛德華茲特別欣賞它的活力與明亮酸度。他認為純淨的果味是主角，酵母帶來的風味較為含蓄。"
         }
       }
-    ]
+    ],
+    "profile": {
+      "grapes": [
+        "Pinot Noir",
+        "Chardonnay"
+      ],
+      "sources": [
+        {
+          "label": "Louis Roederer",
+          "url": "https://app.louis-roederer.com/QR/01/07/-/2008/R/"
+        }
+      ]
+    }
   },
   {
     "productId": "cc487f8c-7b5d-523e-bfe0-8e2561e60253",
@@ -780,7 +1419,20 @@
           "zh-Hant-TW": "堡林爵提到烘烤堅果與李子香氣、微鹹的口感，以及讓人聯想到檸檬和白堊的尾韻。"
         }
       }
-    ]
+    ],
+    "locality": "Aÿ",
+    "profile": {
+      "grapes": [
+        "Pinot Noir"
+      ],
+      "sources": [
+        {
+          "label": "Champagne Bollinger",
+          "url": "https://www.champagne-bollinger.com/en/wine/vieilles-vignes-francaises-2008/"
+        }
+      ],
+      "sweetness": "DRY"
+    }
   },
   {
     "productId": "cec50b7c-d958-5ae6-97ad-91781a0077e9",
@@ -814,6 +1466,19 @@
           "zh-Hant-TW": "據堡林爵刊載的評語，安東尼奧・加洛尼認為這款香檳強勁，有鮮明的葡萄酒質地；清亮的酸度與偏低的補糖量，讓略帶異國情調的風味更顯緊實。"
         }
       }
-    ]
+    ],
+    "profile": {
+      "grapes": [
+        "Pinot Noir",
+        "Chardonnay"
+      ],
+      "sweetness": "DRY",
+      "sources": [
+        {
+          "label": "Champagne Bollinger",
+          "url": "https://www.champagne-bollinger.com/en/wine/bollinger-rd-2008/"
+        }
+      ]
+    }
   }
 ]
