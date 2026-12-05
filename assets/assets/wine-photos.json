@@ -1,152 +1,224 @@
 {
   "de9f27a7-feb1-5b63-9850-436122a1f516": {
     "sourceUrl": "https://totalgrandcru.com/products/domaine-armand-rousseau-chambertin-grand-cru-2016-2",
+    "imageUrl": "https://totalgrandcru.com/cdn/shop/files/111843.jpg?v=1742908237&width=900",
     "credit": "Total Grand Cru",
-    "usage": "reference_only",
+    "usage": "preview_only",
+    "asset": "assets/wine-bottles/armand-rousseau-chambertin-2016.webp",
+    "evidence": "골드색 전면 라벨에서 CHAMBERTIN Grand Cru, Domaine Armand Rousseau 및 2016 확인. 정면 병 전체.",
     "vintageYear": 2016
   },
   "ece63ad7-6c98-5f4e-b22e-228bc5d05bec": {
     "sourceUrl": "https://nyc.flatiron-wines.com/products/armand-rousseau-pere-et-fils-gevrey-chambertin-1er-cru-clos-saint-jacques-2016-750ml",
+    "imageUrl": "https://nyc.flatiron-wines.com/cdn/shop/files/Domaine-Armand-Rousseau-Gevrey-Chambertin-1er-Cru-Clos-Saint-Jacques-2016-Red-Wine-Flatiron-Wines-Spirits-New-York.jpg?v=1778510814&width=1500",
     "credit": "Flatiron Wines",
-    "usage": "reference_only",
+    "usage": "preview_only",
+    "asset": "assets/wine-bottles/armand-rousseau-clos-saint-jacques-2016.webp",
+    "evidence": "전면에 Gevrey-Chambertin 1er Cru Clos St Jacques와 Domaine Armand Rousseau, 목 라벨에 2016 확인. 정면 병 전체.",
     "vintageYear": 2016
   },
   "c3bf5261-6565-5903-ae10-2edac222cb7b": {
     "sourceUrl": "https://www.sothebys.com/en/buy/auction/2026/finest-rarest-wines-pf2644/musigny-cuvee-vieilles-vignes-2016-comte-georges",
+    "imageUrl": "https://sothebys-md.brightspotcdn.com/dims4/default/4e88993/2147483647/strip/true/crop/4722x4719+0+0/resize/4096x4093!/quality/90/?url=http%3A%2F%2Fsothebys-brightspot.s3.amazonaws.com%2Fmedia-desk%2Fb4%2Ffa%2F6e55d9764a89ba12a69888d4322f%2Fpf2644-f028916-01.jpg",
     "credit": "Sotheby’s",
-    "usage": "reference_only",
+    "usage": "preview_only",
+    "asset": "assets/wine-bottles/comte-georges-de-vogue-musigny-vieilles-vignes-2016.webp",
+    "evidence": "왼쪽 병의 전면 라벨에서 MUSIGNY, CUVÉE VIEILLES VIGNES, Domaine Comte Georges de Vogüé, 2016 확인. 원본의 두 병 중 왼쪽 병 추천.",
     "vintageYear": 2016
   },
   "ac17d395-18aa-532f-a267-b699e896f8a2": {
     "sourceUrl": "https://www.thatcherswine.com/products/2016-domaine-georges-roumier-chambolle-musigny-premier-cru-les-amoureuses",
+    "imageUrl": "https://www.thatcherswine.com/cdn/shop/products/BOH-04931057.jpg?v=1671482396",
     "credit": "Thatcher’s Wine",
-    "usage": "reference_only",
+    "usage": "preview_only",
+    "asset": "assets/wine-bottles/georges-roumier-les-amoureuses-2016.webp",
+    "evidence": "Chambolle-Musigny 1er Cru Amoureuses, Domaine G. Roumier, 상자 안 2016이 보이는 정면 병 전체.",
     "vintageYear": 2016
   },
   "d5692abe-a63d-5e41-b35b-e3579c65b3dc": {
     "sourceUrl": "https://grandcruliquidassets.com/products/drc-romanee-conti-2016-750ml",
+    "imageUrl": "https://grandcruliquidassets.com/cdn/shop/files/BURDRCDRRC-0750-2016-F0L0C0_800x.jpg?v=1706807511",
     "credit": "Grand Cru Liquid Assets",
-    "usage": "reference_only",
+    "usage": "preview_only",
+    "asset": "assets/wine-bottles/drc-romanee-conti-2016.webp",
+    "evidence": "MONOPOLE 목 라벨, 전면 ROMANÉE-CONTI, Domaine de la Romanée-Conti, ANNÉE 2016 확인. 정면 병 전체.",
     "vintageYear": 2016
   },
   "5fe3e14c-441c-5850-a134-99a002687359": {
     "sourceUrl": "https://www.thatcherswine.com/products/2016-domaine-de-la-romanee-conti-la-tache-grand-cru-3",
+    "imageUrl": "https://www.thatcherswine.com/cdn/shop/files/Ha-27136075.jpg?v=1745512568",
     "credit": "Thatcher’s Wine",
-    "usage": "reference_only",
+    "usage": "preview_only",
+    "asset": "assets/wine-bottles/drc-la-tache-2016.webp",
+    "evidence": "전면 LA TÂCHE, Société Civile du Domaine de la Romanée-Conti 및 ANNÉE 2016 확인. 정면 병 전체.",
     "vintageYear": 2016
   },
   "8d880bed-3d67-552a-8687-ebfdb1c9de39": {
     "sourceUrl": "https://pleasurewine.com/en/sold-out/683-vosne-romanee-cros-parantoux-2016-emmanuel-rouget.html",
+    "imageUrl": "https://pleasurewine.com/9797-superlarge_default/vosne-romanee-cros-parantoux-2016-emmanuel-rouget.jpg",
     "credit": "Pleasure Wine",
-    "usage": "reference_only",
+    "usage": "preview_only",
+    "asset": "assets/wine-bottles/emmanuel-rouget-cros-parantoux-2016.webp",
+    "evidence": "전면 Vosne-Romanée 1er Cru CROS PARANTOUX, Emmanuel Rouget, 문장 양옆 2016 확인. 정면 병 전체.",
     "vintageYear": 2016
   },
   "d102803c-77d4-57c0-b7e0-d0fb8e8a6ad5": {
     "sourceUrl": "https://ginsbergchan.com/collections/wine-type/products/liger-belair-vosne-romanee-aux-reignots-1er-cru-2042",
+    "imageUrl": "https://ginsbergchan.com/cdn/shop/files/02818ce6-e892-407d-a9b6-6db3d0d0ae21.jpg?v=1781245322&width=1800",
     "credit": "Ginsberg+Chan",
-    "usage": "reference_only",
+    "usage": "preview_only",
+    "asset": "assets/wine-bottles/comte-liger-belair-aux-reignots-2016.webp",
+    "evidence": "정면 전체 병. 전면 VOSNE-ROMANÉE, AUX REIGNOTS - PREMIER CRU, Domaine du Comte Liger-Belair 및 2016 확인.",
     "vintageYear": 2016
   },
   "dc600767-8b31-54cd-971e-107a3dbe134c": {
     "sourceUrl": "https://www.bordeaux-tradition.com/wp-content/uploads/2018/01/LR-2016-FT-GB.pdf",
+    "imageUrl": "https://www.bordeaux-tradition.com/wp-content/uploads/2018/01/LR-2016-FT-GB.pdf",
     "credit": "Domaines Barons de Rothschild Lafite / Bordeaux Tradition",
-    "usage": "reference_only",
+    "usage": "preview_only",
+    "asset": "assets/wine-bottles/lafite-rothschild-2016.webp",
+    "evidence": "Capsule and full base present; 2016 on bottle shoulder and the front label.",
     "vintageYear": 2016,
     "rightsSourceUrl": "https://www.bordeaux-tradition.com/mentions-legales/"
   },
   "3a2531de-6af4-56af-8914-06322a82bfd3": {
     "sourceUrl": "https://www.wineaccess.com/catalog/2016-chateau-cheval-blanc-saint-emilion-grand-cru_a689c626-9aea-4596-87c3-02750d12ebc7/",
+    "imageUrl": "https://static.wineaccess.com/media/optimized/images/products/2025/09/2016_Chateau_Cheval_Blanc_Saint-Emilion_Grand_Cru_Bottleshot/a50d1867faaedb818c18c55ae3e483ed.png",
     "credit": "Wine Access",
-    "usage": "reference_only",
+    "usage": "preview_only",
+    "asset": "assets/wine-bottles/cheval-blanc-2016.webp",
+    "evidence": "Full bottle, CHÂTEAU CHEVAL BLANC and 2016 printed in centre of label; corroborating photographed single bottle at Bonhams lot 159.",
     "vintageYear": 2016
   },
   "190eb037-767b-5e4f-a9fd-63c5aa4dc5f3": {
     "sourceUrl": "https://www.angelus.com/download.php?file=millesimes%2F30%2Ffilename_en%2Fangelus---fm---2016---en.pdf",
+    "imageUrl": "https://www.angelus.com/download.php?file=millesimes%2F30%2Ffilename_en%2Fangelus---fm---2016---en.pdf",
     "credit": "Château Angélus",
-    "usage": "reference_only",
+    "usage": "preview_only",
+    "asset": "assets/wine-bottles/angelus-2016.webp",
+    "evidence": "Full producer studio bottle, extracted with original PDF alpha from technical sheet page 2; front label has ANGELUS and red 2016.",
     "vintageYear": 2016,
     "rightsSourceUrl": "https://www.angelus.com/en/intellectual-property-and-use-of-this-website---legal-disclosure-personal-data-protection-policy.html"
   },
   "179e3c63-8a02-51db-9a5f-fec6288aa577": {
     "sourceUrl": "https://grandcruliquidassets.com/products/petrus-2016-750ml",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0319/8592/6203/products/BDXPETPETR-0750-2016-F0L0C0.jpg?v=1630440214",
     "credit": "Grand Cru Liquid Assets",
-    "usage": "reference_only",
+    "usage": "preview_only",
+    "asset": "assets/wine-bottles/petrus-2016.webp",
+    "evidence": "Full upright red-capsule bottle; front label reads 2016 PETRUS POMEROL; image SKU and 750mL listing agree.",
     "vintageYear": 2016
   },
   "cf52b545-23fd-5981-9b1d-1252fed56b4d": {
     "sourceUrl": "https://www.vinox79.de/products/le-pin-2016",
+    "imageUrl": "https://www.vinox79.de/cdn/shop/products/LePin2016_800x.png?v=1617976695",
     "credit": "VINOX79",
-    "usage": "reference_only",
+    "usage": "preview_only",
+    "asset": "assets/wine-bottles/le-pin-2016.webp",
+    "evidence": "Full upright bottle on original alpha. Label reads Le Pin, Pomerol and handlettered 2016.",
     "vintageYear": 2016
   },
   "c5b9c4ff-63ed-5aa6-882f-ffda42baa45e": {
     "sourceUrl": "https://www.bordeaux-tradition.com/wp-content/uploads/2018/02/Conseillante-2016-FT.pdf",
+    "imageUrl": "https://www.bordeaux-tradition.com/wp-content/uploads/2018/02/Conseillante-2016-FT.pdf",
     "credit": "Bordeaux Tradition",
-    "usage": "reference_only",
+    "usage": "preview_only",
+    "asset": "assets/wine-bottles/la-conseillante-2016.webp",
+    "evidence": "Full upright bottle and short reflection; front label reads LA CONSEILLANTE 2016 and POMEROL.",
     "vintageYear": 2016,
     "rightsSourceUrl": "https://www.bordeaux-tradition.com/mentions-legales/"
   },
   "d9797020-0119-5172-bf11-a422c4350e23": {
     "sourceUrl": "https://www.enotecacollova.com/en/barolo-riserva-monfortino-2015-p8887/",
+    "imageUrl": "https://cdn.enotecacollova.com/media/images/products/8887/large/rossi-barolo_barolo-riserva-monfortino-2015-giacomo-conterno-l-99ec.jpg",
     "credit": "Enoteca Collovà",
-    "usage": "reference_only",
+    "usage": "preview_only",
+    "asset": "assets/wine-bottles/giacomo-conterno-monfortino-2015.webp",
+    "evidence": "Full upright cream-label standard bottle. Neck label 2015 and main label CONTERNO BAROLO RISERVA Monfortino.",
     "vintageYear": 2015
   },
   "76ab3a1c-0607-5a97-bfad-4fba3c974a2a": {
     "sourceUrl": "https://bestofwines.com/wine/wine-producer/pingus/pingus-2016.htm",
+    "imageUrl": "https://bestofwines.com/wine-images/17247_big.jpg",
     "credit": "Best of Wines",
-    "usage": "reference_only",
+    "usage": "preview_only",
+    "asset": "assets/wine-bottles/pingus-2016.webp",
+    "evidence": "Full upright silver-capsule bottle. Legible PINGUS 2016 on front label; 0.75 L seller listing.",
     "vintageYear": 2016
   },
   "e7cb0e07-4431-5347-bcbf-fd57756177dd": {
     "sourceUrl": "https://hedonism.co.uk/products/vega-sicilia-unico-2016",
+    "imageUrl": "https://hedonism.co.uk/cdn/shop/files/HED13546.jpg?v=1781900792&width=1600",
     "credit": "Hedonism Wines",
-    "usage": "reference_only",
+    "usage": "preview_only",
+    "asset": "assets/wine-bottles/vega-sicilia-unico-2016.webp",
+    "evidence": "Full actual straight-on 75 cl product packshot, no overlaid retailer watermark. ÚNICO 2016 clearly printed on front and genuine photo independently cross-checked with exact Catawiki auction bottle.",
     "vintageYear": 2016
   },
   "041d43ec-57d8-58e3-87bf-d29884b709a5": {
     "sourceUrl": "https://www.opusonewinery.com/wp-content/uploads/2022/03/OO_2016TastingNotes_English_Website_Final.pdf",
+    "imageUrl": "https://www.opusonewinery.com/wp-content/uploads/2022/03/OO_2016TastingNotes_English_Website_Final.pdf#page=1",
     "credit": "Opus One Winery",
-    "usage": "reference_only",
+    "usage": "preview_only",
+    "asset": "assets/wine-bottles/opus-one-2016.webp",
+    "evidence": "Producer PDF page 1, extracted embedded JPEG. 2016, OPUS ONE and 750 ML printed on the front.",
     "vintageYear": 2016,
     "rightsSourceUrl": "https://www.opusonewinery.com/terms-and-conditions/"
   },
   "b3ba11f9-2d1d-53ec-be3b-d522b45af53e": {
     "sourceUrl": "https://onlineonly.christies.com/s/fine-rare-wines-online-landmark-cellar/harlan-estate-2016-416/223937",
+    "imageUrl": "https://www.christies.com/img/LotImages/2024/LAW/2024_LAW_23089_0416_000(harlan_estate_2016_2016_1_bottle_per_lot_-115223).jpg?mode=max",
     "credit": "Christie’s Wine",
-    "usage": "reference_only",
+    "usage": "preview_only",
+    "asset": "assets/wine-bottles/harlan-estate-2016.webp",
+    "evidence": "Actual full upright standard 75 cl auction bottle from lot 416, with HARLAN ESTATE and 2016 printed on face, neutral background with no third-party watermark or lot tag.",
     "vintageYear": 2016
   },
   "bb3222fc-d6f9-57ae-8e85-b45f3e49b665": {
     "sourceUrl": "https://www.krug.com/en-us/champagne/krug-grande-cuvee-164eme-edition",
+    "imageUrl": "https://www.krug.com/sites/default/files/node/champagne/field_image/Krug-Grande-Cuvee-164eme-Edition.png",
     "credit": "Krug Champagne",
-    "usage": "reference_only",
+    "usage": "preview_only",
+    "asset": "assets/wine-bottles/krug-grande-cuvee-164.webp",
+    "evidence": "Official full bottle, 164ÈME ÉDITION and 750 ml printed at base label.",
     "edition": 164,
     "rightsSourceUrl": "https://www.krug.com/en-int/terms-conditions-use"
   },
   "9f3241c3-491d-58b3-85af-e543c165bd10": {
     "sourceUrl": "https://www.krug.com/en-int/champagne/krug-clos-du-mesnil-2008",
+    "imageUrl": "https://www.krug.com/sites/default/files/node/champagne/field_image/Krug-Clos-du-Mesnil-2008_0.png",
     "credit": "Krug Champagne",
-    "usage": "reference_only",
+    "usage": "preview_only",
+    "asset": "assets/wine-bottles/krug-clos-du-mesnil-2008.webp",
+    "evidence": "Official full bottle with CLOS DU MESNIL 2008 visible on foil and body label, 750 ml.",
     "vintageYear": 2008,
     "rightsSourceUrl": "https://www.krug.com/en-int/terms-conditions-use"
   },
   "245ec578-9331-5719-b2de-babd9799974b": {
     "sourceUrl": "https://mmdusa.net/portfolio/champagne-louis-roederer/cristal/2008",
+    "imageUrl": "https://mmdusa.b-cdn.net/assets/uploads/bottleshots/_large/champagne-louis-roederer-cristal-2008-bottle-shot-2181-1527875326.png",
     "credit": "Maisons Marques & Domaines · Champagne Louis Roederer",
-    "usage": "reference_only",
+    "usage": "preview_only",
+    "asset": "assets/wine-bottles/louis-roederer-cristal-2008.webp",
+    "evidence": "Official US importer bottle shot CRISTAL 2008 on the front label; file from prior verified local preview. No unconditional publication license found.",
     "vintageYear": 2008
   },
   "cc487f8c-7b5d-523e-bfe0-8e2561e60253": {
     "sourceUrl": "https://www.idealwine.com/en/buy-a-wine/2434241-1-bottle-Brut-Vieilles-Vignes-Francaises-Bollinger-2008-Sparkling-white",
+    "imageUrl": "https://www.idealwine.com/media/70/bf/fb7bd15c692161ebb58ca3851a64.jpg",
     "credit": "iDealwine",
-    "usage": "reference_only",
+    "usage": "preview_only",
+    "asset": "assets/wine-bottles/bollinger-vieilles-vignes-francaises-2008.webp",
+    "evidence": "Actual full frontal 750 mL auction bottle; label visibly reads VIEILLES VIGNES FRANÇAISES and RÉCOLTE 2008. Retain lower iDealwine photographer watermark in original. No unconditional publication license found.",
     "vintageYear": 2008
   },
   "cec50b7c-d958-5ae6-97ad-91781a0077e9": {
     "sourceUrl": "https://vintus.com/champagne-bollinger-r-d-2008-bottle-shot/",
+    "imageUrl": "https://vintus.com/wp-content/uploads/automated-materials/Champagne-Bollinger-RD-2008-Tech-Sheet.pdf#page=1",
     "credit": "VINTUS · Champagne Bollinger",
-    "usage": "reference_only",
+    "usage": "preview_only",
+    "asset": "assets/wine-bottles/bollinger-rd-2008.webp",
+    "evidence": "Official importer bottle shot R.D. 2008 and dégorgement 28 October 2022 on front; file from prior verified local preview. Exact matching source bottle image independently verified in importer technical sheet page 1.",
     "vintageYear": 2008
   }
 }
