@@ -1496,7 +1496,8 @@
         "alcoholTenths": 145,
         "appellationBased": true
       },
-      "tanninTexture": "FINE_GRAINED"
+      "tanninTexture": "FINE_GRAINED",
+      "finish": "HIGH"
     }
   },
   {
@@ -1813,6 +1814,10 @@
         {
           "label": "JamesSuckling.com",
           "url": "https://www.jamessuckling.com/wine-tasting-reports/champagne-annual-report-terroir-and-innovation-keep-the-bubbles-flowing"
+        },
+        {
+          "label": "Julie Cavil / Krug",
+          "url": "https://www.krug.com/fr/champagne/krug-clos-du-mesnil-2008"
         }
       ],
       "sweetness": "DRY",
@@ -1849,7 +1854,8 @@
         },
         "alcoholTenths": 125
       },
-      "acidity": "HIGH"
+      "acidity": "HIGH",
+      "finish": "HIGH"
     }
   },
   {
