@@ -10,7 +10,7 @@
     "vintageYear": 2016,
     "defaultLanguageTag": "ko",
     "descriptions": {
-      "ko": "쥬브레 샹베르탱의 샹베르탱 그랑 크뤼에서 생산한 피노 누아입니다. 도멘은 밭의 중턱에 바다나리 화석이 포함된 석회암과 이회암이 분포한다고 설명합니다.",
+      "ko": "쥬브레 샹베르탱의 그랑 크뤼 샹베르탱에서 자란 피노 누아입니다. 밭 중턱에는 바다나리 화석을 품은 석회암과 이회암이 자리합니다.",
       "en": "Pinot Noir from the Chambertin Grand Cru in Gevrey-Chambertin. The domaine describes a mid-slope section with crinoidal limestone and marl.",
       "ja": "ジュヴレ・シャンベルタンの特級畑シャンベルタンで収穫したピノ・ノワールです。 ドメーヌによると、斜面の中腹にはウミユリの化石を含む石灰岩や泥灰岩が見られます。",
       "zh-Hans": "以热夫雷-香贝丹村香贝丹特级园的黑皮诺酿造。 酒庄资料介绍，坡地中段可见含海百合化石的石灰岩和泥灰岩。",
@@ -24,7 +24,7 @@
         "role": "auction_specialist",
         "sourceLanguageTag": "en",
         "summaries": {
-          "ko": "에드윈 보스는 배럴 시음에서 깊이와 힘, 신선한 산미, 오래 남는 여운에 주목했습니다.",
+          "ko": "배럴 시음에서 신선한 산미와 깊이 있는 풍미가 드러났습니다. 힘 있는 인상이 긴 여운으로 이어졌습니다.",
           "en": "Vos found the barrel sample powerful and deep, with fresh acidity and a finish that stayed with him.",
           "ja": "エドウィン・ヴォスは樽からの試飲で、力強さと奥行き、爽やかな酸、長く続く余韻に注目しました。",
           "zh-Hans": "埃德温·沃斯在桶样品鉴中留意到酒体的力量与深度、鲜活的酸度，以及悠长的余味。",
@@ -38,7 +38,7 @@
         "role": "critic",
         "sourceLanguageTag": "en",
         "summaries": {
-          "ko": "붉고 짙은 커런트에 흙과 꽃의 향이 겹칩니다. 농밀한 맛과 미네랄 여운 속에서 힘과 균형이 공존한다고 봤습니다.",
+          "ko": "붉고 짙은 커런트 향에 흙 내음과 꽃 향이 겹칩니다. 농밀한 풍미와 힘이 균형을 이루고, 끝에 미네랄의 인상이 남습니다.",
           "en": "Meadows found red and dark currants layered with earth and flowers. A concentrated palate and mineral finish combine power with balance.",
           "ja": "赤と黒のカシスに土と花の香りが重なり、凝縮した味わいとミネラルの余韻に力強さと均衡を見いだしました。",
           "zh-Hans": "红色和深色醋栗带出泥土与花香，浓郁的口感与矿物余韵兼具力量和平衡。",
@@ -52,7 +52,7 @@
         "role": "critic",
         "sourceLanguageTag": "en",
         "summaries": {
-          "ko": "산딸기와 체리, 꽃 향에 생생한 산미가 이어집니다. 흑연과 짭짤한 미네랄을 연상시키는 여운이 길다고 평했습니다.",
+          "ko": "산딸기와 체리, 꽃 향을 생기 있는 산미가 받쳐 줍니다. 흑연과 짭짤한 미네랄을 떠올리게 하는 여운이 깁니다.",
           "en": "Moser found red woodland berries, cherry and flowers, carried by lively acidity into a long graphite and saline finish.",
           "ja": "野いちごやチェリー、花の香りに鮮やかな酸が続き、黒鉛を思わせるほのかな塩味の余韻が長いと評しています。",
           "zh-Hans": "野生红莓、樱桃和花香伴随鲜明酸度，余韵绵长，带有石墨和淡淡咸味。",
@@ -66,7 +66,7 @@
         "role": "critic",
         "sourceLanguageTag": "en",
         "summaries": {
-          "ko": "응축감과 풍부함을 갖춘 와인으로, 단단한 인상 속에서도 표현력이 살아 있다고 봤습니다.",
+          "ko": "풍미가 조밀하고 풍부합니다. 시음 당시에도 단단한 짜임 속에서 맛이 또렷하게 드러났습니다.",
           "en": "Robinson found it tightly concentrated and rich, yet already expressive.",
           "ja": "凝縮感と豊かさを持ち、引き締まった印象の中にも表現力があると見ました。",
           "zh-Hans": "罗宾逊认为酒体紧致浓郁，同时保有鲜明的表现力。",
@@ -80,7 +80,7 @@
         "role": "critic",
         "sourceLanguageTag": "en",
         "summaries": {
-          "ko": "붉은 베리와 마른 장미, 옅은 담배 향이 겹칩니다. 미디엄 바디에 타닌의 결이 곱고, 여운까지 긴장감이 이어진다고 평가했습니다.",
+          "ko": "붉은 베리와 말린 장미 사이로 담배 향이 은은하게 비칩니다. 미디엄 바디에 타닌의 결이 곱고, 끝까지 팽팽한 균형을 유지합니다.",
           "en": "Martin found red berries, dried rose and a touch of tobacco. A medium body and fine-grained tannins carry a taut, balanced finish.",
           "ja": "赤いベリー、乾いたバラ、ほのかなタバコが重なり、ミディアムボディときめ細かなタンニンから張りのある余韻に続くと評しています。",
           "zh-Hans": "红色浆果、干玫瑰和淡淡的烟草香彼此交叠。中等酒体与细腻单宁让收尾保持张力与平衡。",
@@ -162,7 +162,7 @@
     "vintageYear": 2016,
     "defaultLanguageTag": "ko",
     "descriptions": {
-      "ko": "쥬브레 샹베르탱의 프르미에 크뤼 클로 생 자크에서 생산한 피노 누아입니다.",
+      "ko": "쥬브레 샹베르탱의 프르미에 크뤼 클로 생 자크에서 자란 피노 누아로 빚었습니다.",
       "en": "Pinot Noir from Clos Saint-Jacques, a Gevrey-Chambertin Premier Cru.",
       "ja": "ジュヴレ・シャンベルタンの一級畑クロ・サン・ジャックで収穫したピノ・ノワールです。",
       "zh-Hans": "以热夫雷-香贝丹村圣雅克园一级地块的黑皮诺酿造。",
@@ -176,7 +176,7 @@
         "role": "critic",
         "sourceLanguageTag": "en",
         "summaries": {
-          "ko": "윌리엄 켈리는 병입 후 시음에서 라즈베리와 새콤한 체리, 꽃과 흙의 향을 짚었습니다. 고운 타닌과 산미가 농축된 맛을 받쳐 준다고 평가했습니다.",
+          "ko": "병입 후 시음에서는 라즈베리와 새콤한 체리, 꽃과 흙의 향이 어우러집니다. 결이 고운 타닌과 산미가 농축된 맛을 받칩니다.",
           "en": "In the bottled wine, Kelley picked up raspberry and sour cherry beside floral and earthy notes, with fine tannins and acidity supporting the concentration.",
           "ja": "ウィリアム・ケリーは瓶詰め後の試飲で、ラズベリーや酸味のあるチェリーに花や土の香りを感じました。きめ細かなタンニンと酸が凝縮した味わいを支えると評しています。",
           "zh-Hans": "威廉·凯利在装瓶后品鉴时辨出了覆盆子、酸樱桃、花香和泥土气息，并认为细致的单宁与酸度为浓郁的风味提供了支撑。",
@@ -233,7 +233,7 @@
     "vintageYear": 2016,
     "defaultLanguageTag": "ko",
     "descriptions": {
-      "ko": "생산자의 2016년 뮈지니 그랑 크뤼 레드는 출시 자료에 비에유 비뉴(고목) 큐베로 기재돼 있습니다. 당시 출시 보고서는 서리로 수확량이 크게 줄었다고 기록합니다.",
+      "ko": "오래된 포도나무에서 거둔 피노 누아로 빚은 뮈지니 그랑 크뤼입니다. 2016년에는 서리로 수확량이 크게 줄었습니다.",
       "en": "The 2016 Musigny Grand Cru red from this producer is identified as the Vieilles Vignes cuvée in the original release. The release report records old vines and a markedly frost-reduced crop.",
       "ja": "発売資料では、この造り手の2016年ミュジニー特級赤はヴィエイユ・ヴィーニュ（古樹）のキュヴェとして掲載されています。 当時の報告では、霜害によって収穫量が大幅に減りました。",
       "zh-Hans": "酒庄的2016年慕西尼特级园红葡萄酒在上市资料中标为老藤款。 当年的上市报告记载，霜冻导致收成大幅减少。",
@@ -247,7 +247,7 @@
         "role": "critic",
         "sourceLanguageTag": "en",
         "summaries": {
-          "ko": "빌 낸슨은 맑은 라즈베리 향, 탄탄한 타닌, 미네랄이 느껴지는 여운을 짚었습니다. 풍성한 맛을 신선함이 받쳐 준다고 봤습니다.",
+          "ko": "라즈베리 향이 맑게 느껴지고 타닌이 맛의 중심을 잡습니다. 풍성한 맛에 신선함이 균형을 더하며, 끝에는 미네랄의 인상이 남습니다.",
           "en": "Nanson found clean raspberry, a substantial tannic core and a mineral finish. Freshness kept the large scale of the wine in balance.",
           "ja": "ビル・ナンソンは、澄んだラズベリーの香り、芯のあるタンニン、余韻のミネラル感を挙げました。豊かな味わいを爽やかさが引き締めていると評しています。",
           "zh-Hans": "比尔·南森注意到纯净的覆盆子香气、扎实的单宁和带矿物感的余味。他认为鲜活感让浓郁的风味保持了平衡。",
@@ -304,7 +304,7 @@
     "vintageYear": 2016,
     "defaultLanguageTag": "ko",
     "descriptions": {
-      "ko": "도멘의 레 자무뢰즈 구획은 동향이며, 돌이 많은 토양에서 피노 누아를 재배합니다. 뮈지니 그랑 크뤼와 가까운 프르미에 크뤼입니다.",
+      "ko": "뮈지니 그랑 크뤼에 가까운 프르미에 크뤼입니다. 도멘은 돌이 많은 동향 구획에서 피노 누아를 기릅니다.",
       "en": "The domaine’s east-facing, rocky Les Amoureuses parcel grows Pinot Noir. The Premier Cru lies close to Musigny Grand Cru.",
       "ja": "ドメーヌのレ・ザムルーズの区画は東向きで、石の多い土壌にピノ・ノワールが植えられています。 特級畑ミュジニーに近い一級畑です。",
       "zh-Hans": "酒庄的爱侣园地块朝东，黑皮诺生长在多石的土壤上。 这处一级园邻近慕西尼特级园。",
@@ -318,7 +318,7 @@
         "role": "critic",
         "sourceLanguageTag": "en",
         "summaries": {
-          "ko": "닐 마틴은 블라인드 시음에서 생생한 붉은 과실, 장미와 돌을 연상시키는 향, 섬세한 타닌에 주목했습니다.",
+          "ko": "블라인드 시음에서는 생생한 붉은 과실에 장미와 돌을 닮은 향이 느껴졌습니다. 특히 타닌의 결이 섬세합니다.",
           "en": "In a blind tasting, Martin found bright red fruit alongside rose and stony notes, with particularly fine tannins.",
           "ja": "ニール・マーティンはブラインド試飲で、鮮やかな赤い果実にバラと石を思わせる香りが重なり、タンニンがとりわけ繊細だと評しました。",
           "zh-Hans": "尼尔·马丁在盲品中注意到鲜明的红色果香、玫瑰与石质气息，以及尤为细致的单宁。",
@@ -376,7 +376,7 @@
     "vintageYear": 2016,
     "defaultLanguageTag": "ko",
     "descriptions": {
-      "ko": "본 로마네의 단일 소유 그랑 크뤼입니다. 영국 수입사의 출시 자료에 따르면 이 밭은 2016년 봄 서리 피해를 대부분 피했습니다.",
+      "ko": "로마네 콩티는 본 로마네의 단독 소유 그랑 크뤼 밭입니다. 2016년 봄에는 서리 피해를 대부분 피했습니다.",
       "en": "A monopole Grand Cru in Vosne-Romanée. The UK importer reports the parcel was largely spared the spring frost in 2016.",
       "ja": "ヴォーヌ・ロマネにある単独所有の特級畑です。 英国の輸入元によると、この畑は2016年の春の霜害をほぼ免れました。",
       "zh-Hans": "这是沃恩-罗曼尼村由单一酒庄独占的特级园。 英国进口商的上市资料记载，该园基本避开了2016年春季的霜冻。",
@@ -390,7 +390,7 @@
         "role": "critic",
         "sourceLanguageTag": "en",
         "summaries": {
-          "ko": "빌 낸슨은 깊은 꽃향과 은은한 짠 기운, 유난히 오래가는 여운을 짚었습니다. 특히 입안에서 느껴지는 맛의 선명함을 높이 평가했습니다.",
+          "ko": "깊은 꽃 향과 희미한 짠 기운이 느껴집니다. 입안에서는 풍미가 유난히 선명하고, 여운도 오래 남습니다.",
           "en": "Nanson found a deep floral nose, a touch of salinity and exceptional persistence. He singled out the palate for its clarity.",
           "ja": "ビル・ナンソンは花の香りの奥行き、ほのかな塩味、際立って長い余韻を挙げ、口に含んだときの味わいの明瞭さを高く評価しました。",
           "zh-Hans": "比尔·南森注意到深邃的花香、隐约的咸鲜气息和格外持久的余味。他特别称赞风味在口中的清晰度。",
@@ -442,7 +442,7 @@
     "vintageYear": 2016,
     "defaultLanguageTag": "ko",
     "descriptions": {
-      "ko": "본 로마네의 단일 소유 그랑 크뤼로 로마네 콩티와는 별개의 밭입니다. 출시 자료에 따르면 라 타슈의 2016년 수확량은 다른 밭의 서리 피해에도 평년 수준이었습니다.",
+      "ko": "라 타슈는 본 로마네에 자리한 독립된 그랑 크뤼 모노폴 밭입니다. 2016년 다른 밭들이 서리 피해를 입은 해에도 라 타슈는 평년 수준의 수확량을 유지했습니다.",
       "en": "A monopole Grand Cru in Vosne-Romanée, distinct from Romanée-Conti. The release report records a normal yield at La Tâche in 2016 despite frost elsewhere.",
       "ja": "ヴォーヌ・ロマネの単独所有の特級畑で、ロマネ・コンティとは別の畑です。 発売資料によると、他の畑が霜の被害を受けた2016年も、ラ・ターシュの収穫量は平年並みでした。",
       "zh-Hans": "这是沃恩-罗曼尼村的独占特级园，与罗曼尼-康帝是不同的葡萄园。 据上市资料，尽管其他葡萄园受到霜冻影响，拉塔希在2016年的产量仍接近常年水平。",
@@ -456,7 +456,7 @@
         "role": "trade",
         "sourceLanguageTag": "en",
         "summaries": {
-          "ko": "아담 브렛스미스는 붉고 검은 과실 사이로 차를 닮은 향을 느꼈습니다. 맛은 응축됐지만 질감이 유연하고 여운이 길다고 평가했습니다.",
+          "ko": "붉은 과실과 검은 과실 사이로 차를 닮은 향이 납니다. 맛은 응축돼 있고 질감은 유연하며, 여운이 길게 이어집니다.",
           "en": "Brett-Smith found red and dark fruit with a tea-like perfume. The palate was concentrated but supple, with a sustained finish.",
           "ja": "アダム・ブレット＝スミスは、赤や黒の果実に茶の葉を思わせる香りを感じました。味わいは凝縮しながらもしなやかで、余韻が長く続くと評しています。",
           "zh-Hans": "亚当·布雷特-史密斯在红色与深色果香中辨出了茶香。他认为风味浓缩而口感柔顺，回味悠长。",
@@ -508,7 +508,7 @@
     "vintageYear": 2016,
     "defaultLanguageTag": "ko",
     "descriptions": {
-      "ko": "크로 파랑투는 본 로마네의 공식 프르미에 크뤼 밭입니다. 디캔터의 해당 빈티지 기록에 따르면 2016년 와인은 드라이한 피노 누아입니다.",
+      "ko": "본 로마네의 프르미에 크뤼 크로 파랑투에서 자란 피노 누아로 빚은 드라이 레드입니다.",
       "en": "Cros Parantoux is an official Premier Cru climat of Vosne-Romanée. The 2016 wine is a dry Pinot Noir according to Decanter’s vintage record.",
       "ja": "クロ・パラントゥはヴォーヌ・ロマネの公式な一級畑です。 『デカンター』の記録では、2016年は辛口のピノ・ノワールです。",
       "zh-Hans": "克罗帕朗图是沃恩-罗曼尼村正式划定的一级园。 据《醇鉴》的年份记录，该2016年酒款为干型黑皮诺。",
@@ -522,7 +522,7 @@
         "role": "critic",
         "sourceLanguageTag": "en",
         "summaries": {
-          "ko": "닐 마틴은 잔에서 와인이 열리며 블랙베리와 라즈베리, 은은한 제비꽃, 서늘한 돌을 연상시키는 기운이 드러난다고 봤습니다.",
+          "ko": "잔에서 향이 열리면서 블랙베리와 라즈베리, 은은한 제비꽃 향이 드러납니다. 서늘한 돌을 떠올리게 하는 기운도 느껴집니다.",
           "en": "Martin found blackberry, raspberry and a hint of violet, with a cool, stony quality as the wine opened.",
           "ja": "ニール・マーティンは、グラスの中で香りが開くにつれ、ブラックベリーやラズベリー、ほのかなスミレと冷たい石を思わせる印象が現れたと評しました。",
           "zh-Hans": "尼尔·马丁发现，随着酒在杯中舒展，黑莓、覆盆子、淡淡的紫罗兰香与清凉的石质气息逐渐显现。",
@@ -576,7 +576,7 @@
     "vintageYear": 2016,
     "defaultLanguageTag": "ko",
     "descriptions": {
-      "ko": "도멘은 본 로마네 프르미에 크뤼 밭 가운데 하나로 오 레뇨를 소개합니다.",
+      "ko": "오 레뇨는 본 로마네의 프르미에 크뤼 밭입니다.",
       "en": "Aux Reignots is a Vosne-Romanée Premier Cru climat shown in the producer’s vineyard register.",
       "ja": "ドメーヌはオー・レニョをヴォーヌ・ロマネの一級畑として紹介しています。",
       "zh-Hans": "酒庄将欧雷尼奥列为沃恩-罗曼尼村的一级园。",
@@ -590,7 +590,7 @@
         "role": "critic",
         "sourceLanguageTag": "en",
         "summaries": {
-          "ko": "빌 낸슨은 향의 깊이와 균형, 입안에서 점차 깊어지는 풍미에 주목했습니다.",
+          "ko": "향에 깊이가 있고 전체적인 균형이 좋습니다. 입안에서 풍미가 차츰 깊어집니다.",
           "en": "Nanson singled it out for its aromatic depth, balance and flavour that built across the palate.",
           "ja": "ビル・ナンソンは、香りの奥行きと均整の取れた味わい、口の中で徐々に厚みを増す風味を評価しました。",
           "zh-Hans": "比尔·南森尤其欣赏香气的深度、平衡感，以及在口中逐渐铺展的风味。",
@@ -642,7 +642,7 @@
     "vintageYear": 2016,
     "defaultLanguageTag": "ko",
     "descriptions": {
-      "ko": "포이약의 라피트 그랑 뱅 2016은 카베르네 소비뇽 92%, 메를로 8%를 블렌딩했습니다. 생산자는 배수가 좋은 카뤼아드 고원의 점토질 자갈과 포도의 마지막 성숙을 도운 9월의 비를 이 빈티지의 배경으로 꼽습니다.",
+      "ko": "포이약의 라피트 그랑 뱅 2016은 카베르네 소비뇽 92%와 메를로 8%를 블렌딩했습니다. 카뤼아드 고원의 점토 섞인 자갈 토양은 물이 잘 빠집니다. 9월에 내린 비는 포도의 마지막 성숙을 도왔습니다.",
       "en": "Lafite’s 2016 grand vin is a Pauillac blend of 92% Cabernet Sauvignon and 8% Merlot. The estate highlights the freely draining clay-gravel of the Carruades plateau and the importance of the September rain to final ripening.",
       "ja": "ポイヤックのグラン・ヴァン。2016年はカベルネ・ソーヴィニヨン92%とメルロ8%です。",
       "zh-Hans": "这款波亚克正牌酒的2016年份由92%赤霞珠和8%梅洛调配。",
@@ -656,7 +656,7 @@
         "role": "critic",
         "sourceLanguageTag": "en",
         "summaries": {
-          "ko": "모저는 검은 베리와 체리에 담배, 설탕에 절인 감귤 껍질의 향이 따라온다고 봤습니다. 탄탄한 타닌이 생기 있는 맛을 받치고, 끝에는 미네랄과 체리가 길게 남는다고 평했습니다.",
+          "ko": "짙은 베리와 체리 향에 담배와 설탕에 절인 감귤 껍질의 향이 더해집니다. 단단한 타닌이 생기 있는 맛을 받치고, 체리와 미네랄의 여운이 길게 남습니다.",
           "en": "Moser found dark berry and cherry accents with tobacco and candied citrus peel. Firm tannins support a lively palate and a lingering mineral and cherry finish.",
           "ja": "モーザーは黒系ベリーとチェリーに、タバコや砂糖漬けの柑橘の皮の香りを見いだしました。引き締まったタンニンが生き生きとした味わいを支え、ミネラル感とチェリーの余韻が続くと評しています。",
           "zh-Hans": "莫泽闻到黑色浆果、樱桃、烟草和糖渍柑橘皮的气息。他认为紧实的单宁支撑着鲜活的口感，矿物感与樱桃风味在收尾时久久不散。",
@@ -670,7 +670,7 @@
         "role": "critic",
         "sourceLanguageTag": "en",
         "summaries": {
-          "ko": "으깬 베리와 담뱃잎, 젖은 흙을 떠올리는 향이 어우러집니다. 탄탄한 타닌이 긴 여운을 이끈다고 평가했습니다.",
+          "ko": "으깬 베리와 담뱃잎, 젖은 흙이 연상됩니다. 탄탄한 타닌이 긴 여운까지 이어집니다.",
           "en": "Suckling found crushed berries, tobacco leaf and damp earth, with firm tannins carrying the finish.",
           "ja": "つぶしたベリー、タバコの葉、湿った土が重なり、引き締まったタンニンが余韻を支えると評しました。",
           "zh-Hans": "揉碎的浆果、烟叶和湿润泥土交织，紧实单宁支撑悠长余韵。",
@@ -684,7 +684,7 @@
         "role": "critic",
         "sourceLanguageTag": "en",
         "summaries": {
-          "ko": "병입 초기에도 잘 익은 블랙베리의 풍부한 과실 향이 선명하다고 평가했습니다.",
+          "ko": "병입 초기 시음에서도 잘 익은 블랙베리의 풍부한 향이 선명했습니다.",
           "en": "Anson found the perfume of ripe blackberry already clear early in bottle.",
           "ja": "瓶詰めから間もない段階で、熟したブラックベリーの香りがはっきりしていると評しました。",
           "zh-Hans": "安森认为在装瓶初期，成熟黑莓的果香就已相当清晰。",
@@ -698,7 +698,7 @@
         "role": "critic",
         "sourceLanguageTag": "en",
         "summaries": {
-          "ko": "짙은 진홍빛을 띠며, 시음 당시 향은 아직 뚜렷하게 열리지 않았다고 평가했습니다.",
+          "ko": "빛깔은 짙은 진홍색입니다. 시음 당시에는 향이 아직 충분히 열리지 않았습니다.",
           "en": "Robinson noted its deep crimson colour and found the nose still closed at the tasting.",
           "ja": "深い真紅の色合いで、試飲時の香りはまだ開き切っていなかったと述べています。",
           "zh-Hans": "罗宾逊注意到色泽深红，品鉴当时香气仍未充分展开。",
@@ -712,7 +712,7 @@
         "role": "critic",
         "sourceLanguageTag": "en",
         "summaries": {
-          "ko": "10년 후 다시 시음했을 때 향은 처음에 절제돼 있지만, 입안에서는 어두운 과실과 농축감이 드러나며 구조가 정교하다고 평가했습니다.",
+          "ko": "10년 후 다시 시음했을 때 첫 향은 절제돼 있었습니다. 입안에서는 짙은 과실의 농축된 맛과 정교한 짜임이 드러났습니다.",
           "en": "At the ten-year retasting, Birchley found a restrained nose followed by concentrated dark fruit and a precise structure.",
           "ja": "10年後の再試飲では、香りは控えめながら、口に含むと黒い果実の凝縮感と精緻な骨格が現れると評しました。",
           "zh-Hans": "十年后重品时，闻香初显内敛，入口则有集中的深色水果和精致结构。",
@@ -785,7 +785,7 @@
     "vintageYear": 2016,
     "defaultLanguageTag": "ko",
     "descriptions": {
-      "ko": "생테밀리옹의 슈발 블랑 그랑 뱅은 자갈, 점토, 모래로 성격이 다른 여러 구획에서 나옵니다. 2016년에는 메를로와 카베르네 프랑에 소량의 카베르네 소비뇽을 더했습니다.",
+      "ko": "생테밀리옹의 슈발 블랑 그랑 뱅은 자갈, 점토, 모래가 저마다 다른 비중으로 섞인 구획에서 나옵니다. 2016년에는 메를로와 카베르네 프랑에 카베르네 소비뇽을 조금 더했습니다.",
       "en": "Cheval Blanc’s Saint-Émilion grand vin draws on different parcels of gravel, clay and sand. The 2016 blend brings together Merlot, Cabernet Franc and a small Cabernet Sauvignon component.",
       "ja": "サンテミリオンのシャトー・シュヴァル・ブラン。2016年はメルロ、カベルネ・フラン、カベルネ・ソーヴィニヨンを使用しています。",
       "zh-Hans": "圣埃美隆的白马酒庄正牌酒。2016年份混酿梅洛、品丽珠和赤霞珠。",
@@ -799,7 +799,7 @@
         "role": "critic",
         "sourceLanguageTag": "en",
         "summaries": {
-          "ko": "모저는 검은 체리, 감초, 허브 향을 짚었습니다. 타닌이 촘촘하게 어우러지며, 마무리에는 잘 익은 과실과 초콜릿, 미네랄의 인상이 남는다고 평했습니다.",
+          "ko": "검은 체리와 감초, 허브 향이 납니다. 타닌이 풍미와 고르게 어우러져 짜임새가 치밀하고, 끝에는 잘 익은 과실과 초콜릿, 미네랄의 인상이 남습니다.",
           "en": "Moser picked out dark cherry, liquorice and herbs. Integrated tannins support a tightly knit wine that closes with ripe fruit, chocolate and a mineral note.",
           "ja": "モーザーは黒いチェリー、リコリス、ハーブの香りに注目しました。タンニンがよく溶け込み、余韻には熟した果実、チョコレート、ミネラル感が残ると評しています。",
           "zh-Hans": "莫泽捕捉到黑樱桃、甘草和香草气息。他认为单宁融合得当，口感结构紧密，余味带有成熟果实、巧克力与矿物感。",
@@ -853,7 +853,7 @@
     "vintageYear": 2016,
     "defaultLanguageTag": "ko",
     "descriptions": {
-      "ko": "앙젤뤼스는 2016년을 ‘르 레요낭’이라 부릅니다. 유난히 건조한 여름을 거친 뒤 10월 4일부터 21일까지 수확했고, 메를로 60%와 카베르네 프랑 40%를 블렌딩했습니다.",
+      "ko": "앙젤뤼스는 2016년 빈티지에 ‘르 레요낭’이라는 이름을 붙였습니다. 유난히 건조한 여름을 지나 10월 4일부터 21일까지 포도를 거뒀습니다. 블렌딩은 메를로 60%와 카베르네 프랑 40%입니다.",
       "en": "Angélus calls 2016 Le Rayonnant. The estate blended 60% Merlot and 40% Cabernet Franc after the exceptionally dry summer and harvested between 4 and 21 October.",
       "ja": "サンテミリオンのシャトー・アンジェリュス。2016年はメルロとカベルネ・フランのブレンドです。",
       "zh-Hans": "金钟酒庄的圣埃美隆正牌酒，2016年份由梅洛和品丽珠调配。",
@@ -867,7 +867,7 @@
         "role": "critic",
         "sourceLanguageTag": "en",
         "summaries": {
-          "ko": "모저는 검은 베리와 꽃향 사이로 정향과 카다멈이 드러난다고 봤습니다. 짜임새 있는 맛에서 타닌이 서서히 강해지고 블랙베리와 미네랄의 여운이 남는다고 평했습니다.",
+          "ko": "검은 베리와 꽃 향에 정향과 카다멈이 더해집니다. 조밀한 맛 속에서 타닌이 점차 뚜렷해지고, 블랙베리와 미네랄의 여운이 남습니다.",
           "en": "Moser found dark berries and flowers alongside clove and cardamom. The compact palate builds in tannic intensity and finishes with blackberry and a mineral edge.",
           "ja": "モーザーは黒系ベリーと花の香りに、クローブやカルダモンが重なると評しました。緻密な口当たりの中でタンニンが次第に強まり、ブラックベリーとミネラル感が余韻に残ります。",
           "zh-Hans": "莫泽在深色浆果与花香中辨出丁香和小豆蔻。紧密的口感里，单宁渐渐增强，余味有黑莓与矿物气息。",
@@ -925,7 +925,7 @@
     "vintageYear": 2016,
     "defaultLanguageTag": "ko",
     "descriptions": {
-      "ko": "페트뤼스는 포므롤 고원의 점토질 밭에서 나옵니다. 토양 아래 자리한 치밀한 스멕타이트 점토가 생산지를 구분하는 특징입니다.",
+      "ko": "포므롤 고원의 점토질 포도밭에서 나옵니다. 표토 아래에는 치밀한 스멕타이트 점토층이 자리합니다.",
       "en": "Petrus comes from a clay-rich site on the Pomerol plateau. Dense smectite clay underlies the vineyard, an identifying feature of the estate’s terroir.",
       "ja": "ポムロールのペトリュス。2016年はメルロで造られています。",
       "zh-Hans": "柏图斯来自波美侯，2016年份由梅洛酿成。",
@@ -939,7 +939,7 @@
         "role": "critic",
         "sourceLanguageTag": "en",
         "summaries": {
-          "ko": "모저는 검은 과실에 크랜베리, 감초, 오렌지 껍질 향이 겹친다고 봤습니다. 단단한 구조 사이로 신선함이 이어지며, 끝에는 감칠맛과 미네랄의 인상이 남는다고 평했습니다.",
+          "ko": "검은 과실에 크랜베리와 감초, 오렌지 껍질 향이 겹칩니다. 단단한 짜임 속에 신선함이 살아 있고, 끝에는 감칠맛과 미네랄의 인상이 남습니다.",
           "en": "Moser described dark fruit with cranberry, liquorice and orange peel. Freshness runs through the firmly structured palate into a savoury, mineral finish.",
           "ja": "モーザーは黒系果実にクランベリー、リコリス、オレンジの皮の香りを感じたと述べています。骨格のある口当たりをみずみずしさが貫き、滋味とミネラル感のある余韻へと続きます。",
           "zh-Hans": "莫泽在深色果香之外，也辨出蔓越莓、甘草和橙皮。清新感贯穿坚实的结构，余味带有鲜味与矿物感。",
@@ -991,7 +991,7 @@
     "vintageYear": 2016,
     "defaultLanguageTag": "ko",
     "descriptions": {
-      "ko": "르 팽은 포므롤 고원에서 만드는 메를로 와인입니다. 티앵퐁 가문은 이곳의 토양을 철 성분이 섞인 점토와 모래질 자갈로 설명합니다.",
+      "ko": "포므롤 고원에서 자란 메를로로 빚습니다. 밭의 토양은 철분이 섞인 점토와 모래질 자갈로 이루어져 있습니다.",
       "en": "Le Pin is a Merlot wine from the Pomerol plateau. The Thienpont family describes its soils as clay and sandy gravel with traces of iron.",
       "ja": "ル・パンの2016年。ポムロールでメルロから造られた赤ワインです。",
       "zh-Hans": "里鹏2016来自波美侯，以梅洛酿制。",
@@ -1005,7 +1005,7 @@
         "role": "critic",
         "sourceLanguageTag": "en",
         "summaries": {
-          "ko": "서클링은 병입 후 시음한 2016 보르도 보고서에서 르 팽을 100점을 받은 여덟 와인에 포함했습니다. 그는 이 그룹의 뚜렷한 개성과 구조를 높이 평가했습니다.",
+          "ko": "병입 후 시음한 2016년 보르도 와인 가운데 100점을 받은 여덟 종에 들었습니다. 함께 선정된 와인들은 개성과 짜임이 뚜렷했습니다.",
           "en": "In his Bordeaux report on the bottled 2016s, Suckling placed Le Pin among eight 100-point wines and singled out the group’s structure and distinction.",
           "ja": "サックリングは瓶詰め後に試飲した2016年ボルドーの中で、ル・パンを100点とした8銘柄の一つに挙げました。このグループの際立つ個性と骨格を高く評価しています。",
           "zh-Hans": "萨克林在2016年份波尔多的装瓶后品鉴报告中，将里鹏列入八款获得100分的葡萄酒。他尤其肯定了这组酒鲜明的个性和结构。",
@@ -1057,7 +1057,7 @@
     "vintageYear": 2016,
     "defaultLanguageTag": "ko",
     "descriptions": {
-      "ko": "라 콩세이양트의 2016 포므롤은 메를로 80%와 카베르네 프랑 20%를 블렌딩했습니다. 생산자 자료에는 회색 점토와 모래질 자갈 토양, 18개월의 배럴 숙성이 기록되어 있습니다.",
+      "ko": "포므롤의 라 콩세이양트 2016은 회색 점토와 모래질 자갈 토양에서 자란 포도를 사용했습니다. 메를로 80%와 카베르네 프랑 20%를 블렌딩해 배럴에서 18개월 숙성했습니다.",
       "en": "La Conseillante’s 2016 Pomerol blends 80% Merlot with 20% Cabernet Franc. Its estate technical sheet describes grey clay and sandy gravel and records 18 months of barrel ageing.",
       "ja": "ポムロールのラ・コンセイヤント。メルロを主体とし、カベルネ・フランを合わせた2016年です。",
       "zh-Hans": "康赛扬酒庄的波美侯2016以梅洛为主，搭配品丽珠。",
@@ -1071,7 +1071,7 @@
         "role": "critic",
         "sourceLanguageTag": "de",
         "summaries": {
-          "ko": "모저는 검은 베리, 설탕에 절인 제비꽃, 익은 체리를 짚었습니다. 둥근 질감과 고운 타닌 뒤로 초콜릿과 말린 자두가 남는다고 평했습니다.",
+          "ko": "검은 베리와 잘 익은 체리 사이로 설탕에 절인 제비꽃을 닮은 향이 납니다. 입안에서는 둥근 질감과 고운 타닌이 느껴지고, 끝에 초콜릿과 말린 자두가 남습니다.",
           "en": "Moser noted dark berries, candied violet and ripe cherry, with a rounded texture and fine tannins. Chocolate and dried plum appear on the finish.",
           "ja": "モーザーは黒系ベリー、砂糖漬けのスミレ、熟したチェリーの香りを挙げました。丸みのある口当たりときめ細かいタンニンに続き、チョコレートとプルーンが余韻に残ると評しています。",
           "zh-Hans": "莫泽辨出黑色浆果、糖渍紫罗兰与成熟樱桃的香气。他认为口感圆润、单宁细致，收尾浮现巧克力和西梅干的风味。",
@@ -1134,7 +1134,7 @@
     "vintageYear": 2015,
     "defaultLanguageTag": "ko",
     "descriptions": {
-      "ko": "몬포르티노는 자코모 콘테르노의 네비올로 바롤로 리제르바입니다. 로베르토 콘테르노는 2015년에 프란차 포도에 아리오네 포도를 더해 여러 밭의 포도를 섞는 방식으로 돌아갔습니다.",
+      "ko": "자코모 콘테르노가 네비올로로 빚는 바롤로 리제르바입니다. 2015년에는 프란차와 아리오네 두 밭의 포도를 한데 모아, 여러 밭의 포도를 함께 쓰던 방식을 되살렸습니다.",
       "en": "Monfortino is Giacomo Conterno’s Nebbiolo Barolo Riserva. For the 2015 release Roberto Conterno included fruit from Arione alongside Francia, returning to a blend of sites.",
       "ja": "ネッビオーロのバローロ・リゼルヴァ。2015年はフランチャにアリオーネのブドウも加わっています。",
       "zh-Hans": "这款巴罗洛珍藏采用内比奥罗酿造，2015年份加入了弗兰恰和阿里奥内两个地块的葡萄。",
@@ -1148,7 +1148,7 @@
         "role": "sommelier_panel",
         "sourceLanguageTag": "it",
         "summaries": {
-          "ko": "ALMA–AIS 시음 자료는 민트, 제비꽃, 감초 향에 주목합니다. 산도와 타닌이 힘과 균형을 잡고 감칠맛이 길게 이어진다고 설명합니다.",
+          "ko": "민트와 제비꽃, 감초 향이 느껴집니다. 산도와 타닌이 힘 있는 풍미에 균형을 더하고 감칠맛은 오래 남습니다.",
           "en": "The ALMA–AIS tasting highlights mint, violets and liquorice. The tasters describe a powerful, balanced wine carried by its acidity and tannins, with a persistent savoury finish.",
           "ja": "ALMA–AISの試飲資料は、ミント、スミレ、リコリスの香りに注目しています。酸とタンニンが力強さとバランスを支え、滋味のある余韻が長く続くと伝えています。",
           "zh-Hans": "ALMA–AIS的品鉴资料着重提到薄荷、紫罗兰和甘草香气。酸度与单宁支撑起强劲而平衡的口感，鲜味在收尾时持续许久。",
@@ -1162,7 +1162,7 @@
         "role": "critic",
         "sourceLanguageTag": "it",
         "summaries": {
-          "ko": "장미와 제비꽃에 가죽, 담배와 카카오 향이 겹칩니다. 힘 있고 묵직한 질감에 타닌의 결이 곱다고 평했습니다.",
+          "ko": "장미와 제비꽃 향에 가죽, 담배, 카카오 향이 겹칩니다. 입안에서 힘과 무게감이 느껴지면서도 타닌의 결이 곱습니다.",
           "en": "Manzoli found rose and violet with leather, tobacco and cocoa. The palate combines weight and power with fine tannins.",
           "ja": "バラやスミレに革、タバコ、カカオが重なり、重厚さときめ細かなタンニンが共存すると評しました。",
           "zh-Hans": "玫瑰与紫罗兰混合皮革、烟草和可可，口感厚重有力，单宁细腻。",
@@ -1176,7 +1176,7 @@
         "role": "enthusiast",
         "sourceLanguageTag": "en",
         "summaries": {
-          "ko": "검은 과일과 제비꽃, 장미 향이 풍성하게 퍼집니다. 함께 시음한 앞선 빈티지보다 향이 잘 열리고 여운이 길었다고 적었습니다.",
+          "ko": "검은 과실과 제비꽃, 장미 향이 풍성합니다. 나란히 시음한 앞선 빈티지보다 향이 더 잘 열렸고 여운도 더 길었습니다.",
           "en": "In this comparative tasting, Ken found generous dark fruit, violet and rose. It opened more readily and lingered longer than the previous vintage tasted.",
           "ja": "黒い果実やスミレ、バラの香りが豊かで、直前のヴィンテージより開きやすく余韻も長かったと記しています。",
           "zh-Hans": "这次对比中，深色水果、紫罗兰和玫瑰香气充沛，比前一款展现更快，余韵更长。",
@@ -1253,7 +1253,7 @@
     "vintageYear": 2016,
     "defaultLanguageTag": "ko",
     "descriptions": {
-      "ko": "피터 시섹이 리베라 델 두에로에서 만드는 대표 레드입니다. 시섹은 2016년 빈티지에서 익은 과실과 산뜻함이 조화를 이룬다고 설명합니다.",
+      "ko": "피터 시섹이 리베라 델 두에로에서 빚는 대표 레드입니다. 생산자 기록에 남은 2016년의 인상은 잘 익은 과실의 풍미와 산뜻함입니다.",
       "en": "Peter Sisseck’s flagship red from Ribera del Duero. Sisseck describes 2016 as balancing ripe fruit with freshness and length.",
       "ja": "リベラ・デル・ドゥエロでピーター・シセックが手がける代表銘柄。2016年について、シセックは果実の熟度と鮮度の両立に触れています。",
       "zh-Hans": "彼得·西塞克在杜埃罗河岸打造的代表酒款。他以成熟果味与清新感的平衡描述2016年份。",
@@ -1267,7 +1267,7 @@
         "role": "critic",
         "sourceLanguageTag": "en",
         "summaries": {
-          "ko": "제임스 서클링은 정교함과 은근히 드러나는 개성을 높이 평가해, 2019년에 시음한 스페인 와인 가운데 1위로 꼽았습니다.",
+          "ko": "짜임이 정교하고 개성이 서서히 드러납니다. 2019년 스페인 와인 시음 결산에서 1위에 올랐습니다.",
           "en": "Suckling singles it out for precision and a quiet, distinctive character, ranking it first among his Spanish wines tasted in 2019.",
           "ja": "ジェームス・サックリングは精緻さと控えめながら際立つ個性を評価し、2019年に試飲したスペインワインの首位に選びました。",
           "zh-Hans": "詹姆斯·萨克林看重它精准而含蓄的个性，将其列为他在2019年品鉴过的西班牙葡萄酒之首。",
@@ -1311,7 +1311,7 @@
     "vintageYear": 2016,
     "defaultLanguageTag": "ko",
     "descriptions": {
-      "ko": "리베라 델 두에로의 베가 시실리아를 대표하는 레드입니다. 2016년은 지역에서 틴토 피노라 부르는 품종을 중심으로 블렌딩했습니다.",
+      "ko": "리베라 델 두에로의 베가 시실리아를 대표하는 레드입니다. 2016년에는 이곳에서 틴토 피노라 부르는 품종을 중심으로 블렌딩했습니다.",
       "en": "A long-aged blend of Tinto Fino and Cabernet Sauvignon. The producer presents the 2016 as fragrant and finely structured, with a subtle palate that opens in the glass.",
       "ja": "ベガ・シシリアを代表するリベラ・デル・ドゥエロの赤。2016年はティント・フィノを軸にしたブレンドです。",
       "zh-Hans": "维加西西里亚在杜埃罗河岸的代表红葡萄酒，2016年份以当地的 Tinto Fino 为主。",
@@ -1325,7 +1325,7 @@
         "role": "critic",
         "sourceLanguageTag": "en",
         "summaries": {
-          "ko": "피터 딘은 야생 체리와 베리 풍미를 짚었습니다. 매끄러운 탄닌과 탄탄한 산도가 부드러운 질감 속에 힘을 더한다고 평했습니다.",
+          "ko": "야생 체리와 베리 풍미가 느껴집니다. 매끄러운 타닌과 탄탄한 산도가 부드러운 질감에 힘을 더합니다.",
           "en": "Dean describes wild cherry and berry fruit, with polished tannins and firm acidity giving a supple wine hidden power.",
           "ja": "ピーター・ディーンは野生のチェリーやベリーの風味に注目。滑らかなタンニンとしっかりした酸が、しなやかな口当たりに力強さを与えると評しました。",
           "zh-Hans": "彼得·迪恩品出了野樱桃和浆果风味。他认为细腻的单宁和坚实的酸度，让柔顺的口感之下藏着力量。",
@@ -1370,7 +1370,7 @@
     "vintageYear": 2016,
     "defaultLanguageTag": "ko",
     "descriptions": {
-      "ko": "나파 밸리의 오퍼스 원 2016은 카베르네 소비뇽을 중심으로 블렌딩한 레드입니다.",
+      "ko": "나파 밸리에서 카베르네 소비뇽을 중심으로 빚은 2016년 레드입니다.",
       "en": "From Napa Valley. The winery describes fresh red and blue fruit, baking spices and a floral lift, with dark cherries and cassis on the palate.",
       "ja": "ナパ・ヴァレーのオーパス・ワン。2016年はカベルネ・ソーヴィニヨン主体のブレンドです。",
       "zh-Hans": "纳帕谷的作品一号，2016年份以赤霞珠为主进行混酿。",
@@ -1384,7 +1384,7 @@
         "role": "critic_publication",
         "sourceLanguageTag": "en",
         "summaries": {
-          "ko": "제임스서클링닷컴은 공개된 시음평 도입부에서 블랙커런트와 블루베리, 허브 향을 짚었습니다.",
+          "ko": "블랙커런트와 블루베리, 허브 향이 어우러집니다.",
           "en": "The public introduction notes blackcurrant, blueberry and herbal aromas.",
           "ja": "ジェームス・サックリングのサイトで公開されている試飲評の冒頭では、カシス、ブルーベリー、ハーブの香りに触れています。",
           "zh-Hans": "詹姆斯·萨克林网站的公开品鉴导语提到黑醋栗、蓝莓与草本气息。",
@@ -1398,7 +1398,7 @@
         "role": "producer",
         "sourceLanguageTag": "en",
         "summaries": {
-          "ko": "와이너리는 잘 익은 검은 체리와 카시스에 허브와 향신료가 더해지고, 고운 타닌 뒤로 다크 초콜릿과 에스프레소의 여운이 남는다고 설명합니다.",
+          "ko": "잘 익은 검은 체리와 카시스에 허브와 향신료가 겹칩니다. 고운 타닌 뒤로 다크 초콜릿과 에스프레소의 여운이 이어집니다.",
           "en": "Opus One describes ripe dark fruit, herbs and spice. Fine-grained tannins give way to dark chocolate and espresso on the finish.",
           "ja": "ワイナリーは黒い果実、ハーブ、スパイスにきめ細かなタンニンが重なり、余韻にダークチョコレートとエスプレッソが残ると説明します。",
           "zh-Hans": "酒庄介绍，深色水果、香草和香料伴着细腻单宁，收尾带有黑巧克力和浓缩咖啡的风味。",
@@ -1412,7 +1412,7 @@
         "role": "critic",
         "sourceLanguageTag": "en",
         "summaries": {
-          "ko": "나파의 풍부한 과실과 보르도풍의 차분한 풍미가 조화를 이룬다고 평가했습니다.",
+          "ko": "나파의 풍부한 과실에 보르도를 연상시키는 차분한 풍미가 어우러집니다.",
           "en": "Hemming found a balance between Napa’s generous fruit and a restrained, savoury Bordeaux character.",
           "ja": "ナパらしい豊かな果実味とボルドーの落ち着いた旨味が調和すると評価しました。",
           "zh-Hans": "赫明认为纳帕丰沛的果味与波尔多式内敛的鲜香相互平衡。",
@@ -1426,7 +1426,7 @@
         "role": "critic",
         "sourceLanguageTag": "en",
         "summaries": {
-          "ko": "싱그러운 검은 체리에 멘톨과 유칼립투스가 겹치고 꽃 향이 두드러진다고 평했습니다.",
+          "ko": "싱그러운 검은 체리에 멘톨과 유칼립투스가 겹칩니다. 그 사이로 꽃 향이 또렷이 올라옵니다.",
           "en": "Anson noted juicy black cherry, menthol and eucalyptus, with a distinct floral lift.",
           "ja": "みずみずしい黒いチェリーにメントールとユーカリが重なり、花の香りが際立つと評しました。",
           "zh-Hans": "安森留意到多汁的黑樱桃、薄荷醇和桉树香气，以及清晰的花香。",
@@ -1440,7 +1440,7 @@
         "role": "critic",
         "sourceLanguageTag": "en",
         "summaries": {
-          "ko": "진홍빛에 향의 긴장감이 느껴지며, 첫인상이 세련됐다고 평가했습니다.",
+          "ko": "진홍빛을 띠며, 향에는 긴장감이 감돕니다. 정제된 첫인상을 남깁니다.",
           "en": "Robinson notes a crimson colour and an expressive nose with tension and polish.",
           "ja": "深紅の色調と張りのある香りから、洗練された印象を受けたと述べています。",
           "zh-Hans": "罗宾逊注意到深红色泽，香气富有张力，整体印象精致。",
@@ -1511,7 +1511,7 @@
     "vintageYear": 2016,
     "defaultLanguageTag": "ko",
     "descriptions": {
-      "ko": "미국 캘리포니아 나파 밸리의 할란 이스테이트에서 생산한 2016년 레드입니다.",
+      "ko": "캘리포니아 나파 밸리의 할란 이스테이트가 빚은 2016년 레드입니다.",
       "en": "Napa Valley estate red from hillside vineyards in the Mayacamas. The 2016 presents full-bodied Cabernet structure within a precise, balanced frame in Decanter’s masterclass tasting.",
       "ja": "カリフォルニア州ナパ・ヴァレーのハーラン・エステートによる2016年の赤ワインです。",
       "zh-Hans": "这是加州纳帕谷哈兰酒庄的2016年份红葡萄酒。",
@@ -1525,7 +1525,7 @@
         "role": "critic",
         "sourceLanguageTag": "en",
         "summaries": {
-          "ko": "조너선 크리스털디는 마스터클래스에서 가장 인상적인 빈티지로 2016년을 꼽았습니다. 균형감과 긴장감, 또렷하게 구분되는 풍미와 질감을 높이 평가했습니다.",
+          "ko": "마스터클래스에서 시음한 빈티지 가운데 2016년이 가장 인상적이었다는 평입니다. 풍미와 질감의 차이가 선명하고, 균형 속에 긴장감이 있습니다.",
           "en": "Cristaldi found 2016 the standout of the class, emphasizing balance, tension and unusually distinct layers of flavor and texture.",
           "ja": "ジョナサン・クリスタルディは試飲会で最も印象に残ったのが2016年だと評しました。均整と緊張感、明瞭な風味や質感の層に注目しています。",
           "zh-Hans": "乔纳森·克里斯塔尔迪认为，2016年份是这场大师班最出彩的一款，尤其称赞它的平衡感、张力，以及清晰可辨的风味和质感层次。",
@@ -1586,7 +1586,7 @@
     "edition": 164,
     "defaultLanguageTag": "ko",
     "descriptions": {
-      "ko": "크루그 그랑 퀴베 164번째 에디션은 2008년 수확분을 바탕으로 서로 다른 11개 연도의 와인을 블렌딩한 샴페인입니다.",
+      "ko": "크루그 그랑 퀴베의 164번째 에디션입니다. 2008년 수확분을 중심으로 서로 다른 11개 수확 연도의 와인을 블렌딩했습니다.",
       "en": "A 164th-edition multi-vintage blend of 127 wines from 11 years spanning the 1990 to 2008 harvests, built around 2008.",
       "ja": "2008年収穫を軸に、11年分の原酒をブレンドしたクリュッグのグランド・キュヴェ第164版です。",
       "zh-Hans": "库克香槟以2008年收成为基底，调配横跨11个年份的基酒，推出大 cuvée 第164版。",
@@ -1600,7 +1600,7 @@
         "role": "critic_publication",
         "sourceLanguageTag": "en",
         "summaries": {
-          "ko": "크루그가 소개한 디캔터의 2021년 시음평은 구운 페이스트리와 헤이즐넛 향, 생기 있고 선명한 질감에 주목했습니다.",
+          "ko": "2021년 시음에서는 구운 페이스트리와 헤이즐넛 향이 뚜렷했습니다. 질감은 생기 있고 선명했습니다.",
           "en": "Decanter’s 2021 review, published on Krug’s product page, notes toasted patisserie and hazelnut against a fresh, precise texture.",
           "ja": "クリュッグが掲載した『デキャンター』の2021年の試飲評は、焼き菓子やヘーゼルナッツの香りに加え、いきいきとして輪郭のはっきりした質感に注目しました。",
           "zh-Hans": "库克香槟刊载的《醇鉴》2021年品鉴评语，提到烘烤糕点与榛子的香气，以及鲜活而清晰的口感。",
@@ -1614,7 +1614,7 @@
         "role": "critic",
         "sourceLanguageTag": "en",
         "summaries": {
-          "ko": "귤과 금귤, 노란 복숭아에 누가 향이 겹칩니다. 라임과 아몬드를 닮은 여운이 생기 있게 이어진다고 평했습니다.",
+          "ko": "귤과 금귤, 노란 복숭아에 누가 향이 겹칩니다. 라임과 아몬드를 떠올리게 하는 생기 있는 여운이 이어집니다.",
           "en": "Moser found mandarin, kumquat and yellow peach alongside nougat, with a lively finish recalling lime and almond.",
           "ja": "ミカン、金柑、黄桃にヌガーの香りが重なり、ライムとアーモンドを思わせる余韻が生き生きと続くと評しています。",
           "zh-Hans": "柑橘、金橘和黄桃中透出牛轧糖的香气，青柠和杏仁的余韵明亮活泼。",
@@ -1628,7 +1628,7 @@
         "role": "critic",
         "sourceLanguageTag": "en",
         "summaries": {
-          "ko": "구조감 있는 2008년 수확분이 중심이지만, 시음 당시에는 이미 맛이 열려 있고 질감이 부드러웠다고 평가했습니다.",
+          "ko": "단단한 구조를 지닌 2008년 수확분이 블렌드의 중심입니다. 시음 당시에는 풍미가 이미 열려 있었고 질감도 부드러웠습니다.",
           "en": "The team found it open and smooth in texture despite the firm structure of the 2008 base.",
           "ja": "骨格のある2008年のワインが軸ですが、試飲では味わいが開き、質感は滑らかだったと評しています。",
           "zh-Hans": "基酒虽有2008年份鲜明的骨架，品鉴时风味已充分舒展，质感柔顺。",
@@ -1642,7 +1642,7 @@
         "role": "critic",
         "sourceLanguageTag": "en",
         "summaries": {
-          "ko": "그을린 브리오슈에 사과와 복숭아, 꿀 향이 더해집니다. 맛은 응축됐지만 입안에서는 가볍고 생기 있게 느껴졌다고 평했습니다.",
+          "ko": "그을린 브리오슈에 사과와 복숭아, 꿀 향이 더해집니다. 입안에서는 응축된 풍미와 경쾌함이 함께 느껴집니다.",
           "en": "Avellan found charred brioche with apple, peach and honey. The palate is concentrated yet feels light on its feet and lively.",
           "ja": "香ばしいブリオッシュにリンゴ、桃、蜂蜜が重なり、凝縮した味わいながら口当たりは軽やかで生き生きしていると評しました。",
           "zh-Hans": "微焦的布里欧修面包带着苹果、桃和蜂蜜香气。味道浓缩，入口却轻盈活泼。",
@@ -1656,7 +1656,7 @@
         "role": "critic",
         "sourceLanguageTag": "en",
         "summaries": {
-          "ko": "아몬드와 소금에 절인 레몬 향을 꼽았습니다. 둥근 질감과 강도, 섬세함과 신선함이 균형을 이룬다고 평가했습니다.",
+          "ko": "아몬드와 소금에 절인 레몬을 떠올리게 하는 향입니다. 둥근 질감에 풍미의 힘과 섬세함, 신선함이 고르게 어우러집니다.",
           "en": "The panel noted almond and preserved lemon, finding a balance of rounded texture, intensity, finesse and freshness.",
           "ja": "アーモンドと塩漬けレモンが香り、丸み、力強さ、繊細さ、鮮度が調和すると評しています。",
           "zh-Hans": "评审团闻到杏仁和盐渍柠檬，认为圆润质地、力度、细腻感和清新度达到平衡。",
@@ -1733,7 +1733,7 @@
     "vintageYear": 2008,
     "defaultLanguageTag": "ko",
     "descriptions": {
-      "ko": "르 메닐 쉬르 오제의 한 포도밭에서 수확한 2008년 샤르도네로 만든 크루그 샴페인입니다.",
+      "ko": "르 메닐 쉬르 오제의 단일 포도밭에서 2008년에 거둔 샤르도네만으로 빚은 샴페인입니다.",
       "en": "A single-vintage Chardonnay from Krug’s 1.84-hectare walled vineyard in Le Mesnil-sur-Oger. The house highlights citrus, gentle toast and a faint mint note.",
       "ja": "ル・メニル・シュル・オジェの区画で育った2008年のシャルドネから造るクリュッグのシャンパーニュです。",
       "zh-Hans": "库克以梅尼勒-叙尔-奥热单一地块的2008年霞多丽酿造这款香槟。",
@@ -1747,7 +1747,7 @@
         "role": "critic_publication",
         "sourceLanguageTag": "en",
         "summaries": {
-          "ko": "고에미요의 사전 시음평은 놀라울 만큼 젊은 인상과 레몬·싱그러운 풀 향, 정교한 질감을 짚었습니다.",
+          "ko": "사전 시음에서 유난히 젊은 인상을 남겼습니다. 레몬과 싱그러운 풀 향이 나고 입안에서 정교한 질감이 느껴집니다.",
           "en": "The guide’s preview tasting found a remarkably youthful wine, with lemon, fresh plant notes and an exceptionally precise palate.",
           "ja": "『ゴ・エ・ミヨ』は事前試飲で、驚くほど若々しい印象と、レモンや新鮮な草木を思わせる香り、精緻な口当たりを評価しました。",
           "zh-Hans": "《戈和米约》在预先品鉴时认为，这款酒格外年轻鲜活，带有柠檬和清新的草木气息，口感精准。",
@@ -1761,7 +1761,7 @@
         "role": "critic",
         "sourceLanguageTag": "en",
         "summaries": {
-          "ko": "라임과 아몬드 케이크, 오렌지 마멀레이드를 떠올렸습니다. 하얀 과육의 과일과 감귤이 팽팽한 질감을 타고 이어지고, 여운은 짭짤하고 허브 향이 난다고 평했습니다.",
+          "ko": "라임과 아몬드 케이크, 오렌지 마멀레이드 향이 납니다. 흰 과육의 과일과 감귤 풍미가 팽팽하게 이어지며, 끝에는 허브 향과 짭짤함이 남습니다.",
           "en": "Moser found lime, almond cake and orange marmalade. White stone fruit and citrus lead into a long, herbal and saline finish.",
           "ja": "ライム、アーモンドケーキ、オレンジマーマレードの香り。白い核果と柑橘から、塩味とハーブの長い余韻へ続きます。",
           "zh-Hans": "青柠、杏仁蛋糕和橙子果酱带出白色核果与柑橘，尾韵悠长，有咸鲜与草本气息。",
@@ -1775,7 +1775,7 @@
         "role": "critic",
         "sourceLanguageTag": "en",
         "summaries": {
-          "ko": "크루그에 실린 평가에서 분필과 레몬, 구운 빵 향을 짚었습니다. 촘촘한 기포와 선명한 산도가 긴 여운을 이끈다고 평가했습니다.",
+          "ko": "분필과 레몬, 구운 빵을 떠올리게 하는 향이 어우러집니다. 촘촘한 기포와 선명한 산도가 긴 여운을 이끕니다.",
           "en": "In Krug’s published excerpt, Suckling found chalk, lemon and toast, with fine bubbles and bright acidity carrying the finish.",
           "ja": "クリュッグ掲載の評価では白亜、レモン、トーストを挙げ、細かな泡と鮮明な酸が長い余韻を支えると評しました。",
           "zh-Hans": "库克酒庄转载的评价提到粉笔、柠檬和烤面包，细密气泡与明亮酸度延续至收尾。",
@@ -1789,7 +1789,7 @@
         "role": "producer",
         "sourceLanguageTag": "en",
         "summaries": {
-          "ko": "크루그 셀러 마스터는 선명하고 섬세한 구조와 실크를 닮은 질감, 오래 남는 여운을 강조했습니다.",
+          "ko": "짜임은 섬세하고 선이 또렷합니다. 질감은 비단처럼 매끄럽고 여운은 오래 남습니다.",
           "en": "Krug’s cellar master highlights a delicate, precise structure, silky texture and a long finish.",
           "ja": "クリュッグの醸造責任者は、繊細で明確な骨格、絹のような質感と長い余韻を強調しています。",
           "zh-Hans": "库克首席酿酒师强调结构精细鲜明，质感如丝，余韵持久。",
@@ -1869,7 +1869,7 @@
     "vintageYear": 2008,
     "defaultLanguageTag": "ko",
     "descriptions": {
-      "ko": "루이 로드레의 크리스탈 2008은 피노 누아와 샤르도네를 블렌딩한 화이트 샴페인입니다.",
+      "ko": "루이 로드레의 크리스탈 2008은 피노 누아와 샤르도네로 빚은 화이트 샴페인입니다.",
       "en": "The 2008 white Cristal blends 60% Pinot Noir and 40% Chardonnay. The producer notes candied citrus and pear, with a fresh, chalky finish.",
       "ja": "ルイ・ロデレールの2008年クリスタル。ピノ・ノワールとシャルドネを使った白のシャンパーニュです。",
       "zh-Hans": "路易王妃的水晶香槟2008，由黑皮诺和霞多丽调配。",
@@ -1883,7 +1883,7 @@
         "role": "critic",
         "sourceLanguageTag": "en",
         "summaries": {
-          "ko": "마이클 에드워즈는 생기와 밝은 산도에 주목했습니다. 효모 향이 앞서기보다 순수한 과실 풍미가 중심을 이룬다고 평했습니다.",
+          "ko": "선명한 산도가 입안에 생기를 더합니다. 효모의 인상은 절제돼 있고 맑은 과실 풍미가 중심을 이룹니다.",
           "en": "Edwards was struck by the energy and bright acidity, and by the focus on pure fruit rather than overt yeasty character.",
           "ja": "マイケル・エドワーズは、いきいきとした味わいと明るい酸に注目。酵母由来の香りは控えめで、澄んだ果実味が中心だと評しました。",
           "zh-Hans": "迈克尔·爱德华兹尤其欣赏它的活力和明亮酸度。他认为纯净的果味占主导，酵母风味并未抢占风头。",
@@ -1946,7 +1946,7 @@
     "vintageYear": 2008,
     "defaultLanguageTag": "ko",
     "descriptions": {
-      "ko": "샹파뉴 아이 마을에서 접목하지 않은 피노 누아로 만든 2008년 블랑 드 누아입니다.",
+      "ko": "샹파뉴 아이 마을에서 접목하지 않은 피노 누아를 거둬 빚은 2008년 블랑 드 누아입니다.",
       "en": "The 2008 Blanc de Noirs is Pinot Noir from two ungrafted plots in Aÿ. Bollinger describes roasted nuts and plum, with saline texture and a lemon-chalk finish.",
       "ja": "アイ村の接ぎ木していないピノ・ノワールから造る、2008年のブラン・ド・ノワールです。",
       "zh-Hans": "这款2008年黑中白香槟采用阿伊村未嫁接的黑皮诺酿造。",
@@ -1961,7 +1961,7 @@
         "sourceLanguageTag": "en",
         "summaries": {
           "en": "Bollinger describes roasted nuts alongside plum, followed by a saline mouthfeel and a finish that recalls lemon and chalk.",
-          "ko": "볼랭저는 구운 견과와 자두 향, 염분이 느껴지는 질감과 레몬·분필을 연상시키는 끝맛을 꼽습니다.",
+          "ko": "구운 견과와 자두 향이 올라옵니다. 입안에서는 짭짤한 느낌이 들고, 끝맛은 레몬과 분필을 떠올리게 합니다.",
           "ja": "ボランジェは炒ったナッツとプラム、塩味を感じる口当たり、レモンとチョークを思わせる余韻を挙げています。",
           "zh-Hans": "堡林爵提到烘烤坚果与李子香气、微咸的口感，以及让人联想到柠檬和白垩的余味。",
           "zh-Hant-TW": "堡林爵提到烘烤堅果與李子香氣、微鹹的口感，以及讓人聯想到檸檬和白堊的尾韻。"
@@ -2006,7 +2006,7 @@
     "vintageYear": 2008,
     "defaultLanguageTag": "ko",
     "descriptions": {
-      "ko": "볼랭저 R.D. 2008은 효모 찌꺼기와 함께 오래 숙성한 뒤 데고르주망하는 샴페인입니다.",
+      "ko": "볼랭저 R.D. 2008은 효모 침전물과 함께 오래 숙성한 뒤 데고르주망을 거친 샴페인입니다.",
       "en": "Late-disgorged extra-brut Champagne from 71% Pinot Noir and 29% Chardonnay. The producer notes marzipan, citrus and a saline hazelnut finish.",
       "ja": "ボランジェのR.D. 2008。長期熟成を経てから澱を取り除く、遅いデゴルジュマンのシャンパーニュです。",
       "zh-Hans": "这是堡林爵的R.D. 2008，在长期带酒泥陈年后再进行除渣。",
@@ -2020,7 +2020,7 @@
         "role": "critic",
         "sourceLanguageTag": "en",
         "summaries": {
-          "ko": "볼랭저가 공개한 안토니오 갈로니의 평은 이 샴페인의 힘과 와인다운 풍미를 강조합니다. 이국적인 인상을 선명한 산도와 낮은 도자주가 팽팽하게 잡아준다고 봤습니다.",
+          "ko": "힘과 와인다운 풍미가 느껴집니다. 이국적인 인상에 선명한 산도와 낮은 도사주가 긴장감을 더합니다.",
           "en": "Galloni sees a powerful, vinous Champagne with an exotic side held taut by pronounced acidity and low dosage.",
           "ja": "ボランジェが掲載したアントニオ・ガッローニの評では、力強くワインらしい味わいが印象的です。異国情緒を感じさせる風味を、鮮明な酸と低いドザージュが引き締めると述べています。",
           "zh-Hans": "据堡林爵转载的评语，安东尼奥·加洛尼觉得这款香槟力量感十足，颇具葡萄酒的质感。鲜明的酸度与低补糖量收紧了它异域般的风味。",
